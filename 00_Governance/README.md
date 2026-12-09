@@ -87,3 +87,10 @@ Since you've separated the projects, I would treat **BGF** as the permanent gove
 - [Decision_Governance](Decision_Governance.md)
 - [Document_Governance](Document_Governance.md)
 - [Framework_Change_Control](Framework_Change_Control.md)
+
+## Additional recovered drafts
+
+- [Guiding principles](Guiding_Principles.md)
+- [Definitions](Definitions.md)
+- [Risk and compliance](Risk_and_Compliance.md)
+- [Framework interfaces](Framework_Interfaces.md)

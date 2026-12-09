@@ -19,3 +19,7 @@ Formalize charter and terminology; define interfaces and conflict resolution; de
 ## Limitations
 
 All 12 raw archives inspected for artifact candidates; exhaustive semantic reconciliation and individual companion-document validation are not certified. Drafts are not approved requirements. Future AI expansion modules and software capabilities remain proposals. No runtime or business validation performed. Local synchronization must be verified by the repository operator.
+
+## Reference validation update
+
+All 14 subsystem and nested operational README files checked for relative Markdown link targets at baseline `7a81f82d4de1b078bbda34f1aa6f1b96d6c18369`; no missing targets found. Roles hierarchy corrected and proposed AI modules clarified. Individual companion validation remains outstanding.

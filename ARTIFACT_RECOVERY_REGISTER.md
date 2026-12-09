@@ -124,3 +124,7 @@ Input baseline: `037eeeb0d6d6fef3e48654014f0cda1fcf94e219`. All 12 raw archives 
 - [Architecture reconciliation](ARCHITECTURE_RECONCILIATION.md) — structural decisions and lifecycle vocabulary.
 
 Semantic completeness and individual companion-document validation are not certified.
+
+## Reference validation pass
+
+At baseline `7a81f82d4de1b078bbda34f1aa6f1b96d6c18369`, all 14 subsystem and nested operational README files were fetched and their relative Markdown link targets checked against the Git tree; no missing targets were found. Corrected obsolete Roles hierarchy, clarified proposed AI module identifiers, and indexed four additional Governance drafts. Companion specification validation and exhaustive archive reconciliation remain open.

@@ -332,3 +332,7 @@ This subsystem establishes the foundation for safely integrating AI into the Bus
 - [AI_Knowledge_Integration](AI_Knowledge_Integration.md)
 - [AI_Compliance_Mapping](AI_Compliance_Mapping.md)
 - [AI_Audit_and_Evidence](AI_Audit_and_Evidence.md)
+
+## Module status clarification
+
+Numbered AI expansion modules in the historical design are proposed internal capabilities, not top-level BGF subsystems or implemented directories.
