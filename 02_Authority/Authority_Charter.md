@@ -23,3 +23,9 @@ Use the [subsystem design](README.md) for the historical rationale and detailed 
 ## Open decisions
 
 Actual assignments, thresholds, review cadence, applicable obligations and implementation mechanisms remain subject to authorized review where relevant.
+
+## Historical design requirements — reconciliation
+
+Authority records include ID, name, description, type, grantor, assigned role, scope, constraints, financial and geographic limits, effective and expiration dates, review cycle, status, evidence and related policies. Authority categories are organizational, functional, financial, operational, policy, information and AI. Delegation retains grantor accountability unless explicitly reassigned. Machine-readable authority is a design objective.
+
+These are recovered design proposals, not approved controls. See the source archive linked above.

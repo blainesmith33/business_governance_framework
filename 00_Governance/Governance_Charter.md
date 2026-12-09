@@ -24,3 +24,9 @@ Use the [subsystem design](README.md) for the historical rationale and detailed 
 ## Open decisions
 
 Actual assignments, thresholds, review cadence, applicable obligations and implementation mechanisms remain subject to authorized review where relevant.
+
+## Historical design requirements — reconciliation
+
+The proposed hierarchy is governance, policies, standards, procedures, work instructions, automation rules and operational records. Authority assignments constrain every level. Subsystems inherit governing rules; human, AI and automation boundaries must be defined.
+
+These are recovered design proposals, not approved controls. See the source archive linked above.
