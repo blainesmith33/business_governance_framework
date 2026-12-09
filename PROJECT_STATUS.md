@@ -31,3 +31,7 @@ All 99 companion documents checked in bounded batches for relative link targets,
 ## Historical semantic review — 2026-12-09
 
 Reviewed substantive BGF subsystem text from all ten subsystem raw exports, the chat structure overview and project-description conversation. Expanded 24 companion drafts with omitted historical design elements in two commits. Alternate ACMP branch excluded. The project-description conversation includes repeated drafts and tool-related messages; no additional completed artifact identified beyond the existing description. This is a targeted semantic recovery pass, not exhaustive requirement-by-requirement certification. Original archives remain unchanged. Detailed specifications and approval remain pending.
+
+## Traceability mapping update
+
+All 12 raw archives indexed and mapped by historical section to draft destinations. See [traceability index](traceability/README.md). Atomic requirement extraction and individual coverage verification remain open.
