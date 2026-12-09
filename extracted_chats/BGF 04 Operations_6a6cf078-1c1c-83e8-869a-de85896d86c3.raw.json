@@ -1,0 +1,529 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "6a6cf078-1c1c-83e8-869a-de85896d86c3",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "create_time": 1785524375.347349,
+  "current_node": "84a28e1a-529f-424c-9b64-3aa4541762b3",
+  "default_model_slug": "auto",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "4af691ff-b964-417e-ac69-fe27931f5da0": {
+      "children": [
+        "84a28e1a-529f-424c-9b64-3aa4541762b3"
+      ],
+      "id": "4af691ff-b964-417e-ac69-fe27931f5da0",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1785524375.924066,
+        "end_turn": null,
+        "id": "4af691ff-b964-417e-ac69-fe27931f5da0",
+        "metadata": {
+          "can_save": false,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "auto",
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "message_type": "next",
+          "model_slug": "gpt-5-5",
+          "model_switcher_deny": [],
+          "parent_id": "0bd4e88e-0b99-46c0-a5cc-c8d009bc9e82",
+          "request_id": "723cee57-a3fc-48d2-a95f-9c388f63a6d9",
+          "resolved_model_slug": "gpt-5-5",
+          "turn_exchange_id": "bd67efe5-fa46-4616-a0a5-1e2f1997daa9",
+          "working_turn_id": "bd67efe5-fa46-4616-a0a5-1e2f1997daa9"
+        },
+        "recipient": "web",
+        "status": "finished_successfully",
+        "update_time": 1785524375.924066,
+        "weight": 1
+      },
+      "parent": "4c4f95ca-c446-42bf-8749-5b3e2d28c4ba"
+    },
+    "4c4f95ca-c446-42bf-8749-5b3e2d28c4ba": {
+      "children": [
+        "4af691ff-b964-417e-ac69-fe27931f5da0"
+      ],
+      "id": "4c4f95ca-c446-42bf-8749-5b3e2d28c4ba",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "04_Operations for BGF"
+          ]
+        },
+        "create_time": 1785524374.854,
+        "end_turn": null,
+        "id": "4c4f95ca-c446-42bf-8749-5b3e2d28c4ba",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "723cee57-a3fc-48d2-a95f-9c388f63a6d9",
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "bd67efe5-fa46-4616-a0a5-1e2f1997daa9",
+          "working_turn_id": "bd67efe5-fa46-4616-a0a5-1e2f1997daa9"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524400.655432,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "84a28e1a-529f-424c-9b64-3aa4541762b3": {
+      "children": [],
+      "id": "84a28e1a-529f-424c-9b64-3aa4541762b3",
+      "message": {
+        "author": {
+          "metadata": {
+            "real_author": "tool:web"
+          },
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "For the **Business Governance Framework (BGF)**, **04_Operations** is the subsystem that transforms governance into repeatable daily execution. While the Governance Structure defines *what exists*, Roles define *who acts*, Authority defines *who decides*, and Policies define *what rules exist*, the Operations subsystem defines **how governance is actually performed on an ongoing basis**. citeturn0search0turn0search12\n\n# 04_Operations\n\n## Purpose\n\nThe Operations subsystem establishes the recurring operational processes required to administer, monitor, maintain, and improve the Business Governance Framework.\n\nIts purpose is to ensure governance is not merely documented but continuously executed.\n\n---\n\n# Scope\n\nThis subsystem governs:\n\n- Governance workflows\n- Meeting cadence\n- Decision execution\n- Record management\n- Change execution\n- Review cycles\n- Escalation procedures\n- Operational metrics\n- Governance maintenance\n- Continuous improvement\n\n---\n\n# Inputs\n\nOperations receives inputs from:\n\n- Governance Structure\n- Roles\n- Authority\n- Policies\n- Strategic initiatives\n- Business objectives\n- Risk findings\n- Audit results\n- Improvement requests\n\n---\n\n# Outputs\n\nOperations produces:\n\n- Governance activities\n- Meeting records\n- Decision logs\n- Action items\n- Status reports\n- Governance dashboards\n- Operational metrics\n- Improvement recommendations\n- Governance health assessments\n\n---\n\n# Core Components\n\n## 04.01 Governance Calendar\n\nDefines recurring governance events.\n\nExamples:\n\n- Executive Reviews\n- Board Meetings\n- Policy Reviews\n- Quarterly Assessments\n- Annual Governance Review\n- Risk Reviews\n- Compliance Reviews\n\n---\n\n## 04.02 Governance Workflows\n\nDefines repeatable operational procedures.\n\nExamples:\n\n- Policy approval\n- Role creation\n- Authority assignment\n- Exception handling\n- Governance change requests\n- Escalation workflow\n- Review workflow\n\n---\n\n## 04.03 Meeting Management\n\nDefines:\n\n- Required attendees\n- Agenda standards\n- Voting procedures\n- Decision recording\n- Action tracking\n- Follow-up requirements\n\n---\n\n## 04.04 Decision Operations\n\nOperational lifecycle of governance decisions.\n\nIncludes:\n\n- Proposal\n- Review\n- Approval\n- Communication\n- Implementation\n- Verification\n- Closure\n\n---\n\n## 04.05 Action Management\n\nTracks governance work.\n\nEach action should include:\n\n- Owner\n- Due date\n- Priority\n- Status\n- Dependencies\n- Evidence\n- Completion verification\n\n---\n\n## 04.06 Operational Metrics\n\nMeasures governance effectiveness.\n\nExamples:\n\n- Policy compliance\n- Review completion rate\n- Open governance actions\n- Average decision time\n- Escalation frequency\n- Audit findings\n- Exception count\n- Governance maturity\n\n---\n\n## 04.07 Change Operations\n\nCoordinates governance modifications.\n\nLifecycle:\n\n1. Request\n2. Assessment\n3. Approval\n4. Implementation\n5. Validation\n6. Documentation\n7. Communication\n\n---\n\n## 04.08 Governance Maintenance\n\nRoutine maintenance activities:\n\n- Archive obsolete documents\n- Validate role assignments\n- Verify authorities\n- Review policies\n- Update registers\n- Review references\n- Maintain templates\n\n---\n\n## 04.09 Escalation Operations\n\nDefines:\n\n- Escalation triggers\n- Escalation paths\n- Required approvals\n- Response timelines\n- Resolution tracking\n\n---\n\n## 04.10 Continuous Improvement\n\nGovernance should continually evolve.\n\nImprovement sources include:\n\n- Audits\n- Incidents\n- Lessons learned\n- Performance metrics\n- Employee feedback\n- Customer feedback\n- Regulatory changes\n- Strategic changes\n\n---\n\n# Operational Principles\n\nOperations should always be:\n\n- Repeatable\n- Transparent\n- Auditable\n- Measurable\n- Documented\n- Traceable\n- Role-driven\n- Policy-driven\n- Evidence-based\n- Continuously improving\n\n---\n\n# Relationships\n\nOperations depends on:\n\n- **00_Governance Structure** — provides the governance architecture.\n- **01_Roles** — identifies who performs governance work.\n- **02_Authority** — defines decision rights and approvals.\n- **03_Policies** — supplies the governing rules.\n\nOperations provides execution support for:\n\n- **05_Compliance**\n- **06_Risk**\n- **07_Audit**\n- **08_Reporting**\n- **09_Continuous_Improvement**\n\n---\n\n# Deliverables\n\nRecommended directory structure:\n\n```text\n04_Operations/\n├── Governance_Calendar.md\n├── Governance_Workflows.md\n├── Meeting_Standards.md\n├── Decision_Operations.md\n├── Action_Management.md\n├── Operational_Metrics.md\n├── Change_Operations.md\n├── Governance_Maintenance.md\n├── Escalation_Operations.md\n├── Continuous_Improvement.md\n├── SOPs/\n├── Templates/\n├── Checklists/\n└── Records/\n```\n\nThis subsystem serves as the **operational engine of the BGF**, converting governance intent into disciplined, repeatable execution through standardized workflows, defined ownership, measurable controls, and continuous improvement. citeturn0search0turn0search5"
+          ]
+        },
+        "create_time": 1785524377.070039,
+        "end_turn": true,
+        "id": "84a28e1a-529f-424c-9b64-3aa4541762b3",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "voqn23",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [
+            {
+              "alt": "([Process Street](https://www.process.st/operations-framework/?utm_source=chatgpt.com))",
+              "end_idx": 424,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "Process Street",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1781052267,
+                  "refs": [
+                    {
+                      "ref_index": 0,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 12,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "Deloitte",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "Developing an effective",
+                      "url": "https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Financial-Services/dttl-fsi-US-FSI-Developinganeffectivegovernance-031913.pdf?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "Operations Framework",
+                  "url": "https://www.process.st/operations-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search0turn0search12",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.process.st/operations-framework/",
+                "https://www.process.st/operations-framework/?utm_source=chatgpt.com",
+                "https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Financial-Services/dttl-fsi-US-FSI-Developinganeffectivegovernance-031913.pdf",
+                "https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Financial-Services/dttl-fsi-US-FSI-Developinganeffectivegovernance-031913.pdf?utm_source=chatgpt.com"
+              ],
+              "start_idx": 391,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([Process Street](https://www.process.st/operations-framework/?utm_source=chatgpt.com))",
+              "end_idx": 4811,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "Process Street",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1781052267,
+                  "refs": [
+                    {
+                      "ref_index": 0,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 5,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "brimco.io",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "Business Operational Governance | Brimco",
+                      "url": "https://www.brimco.io/terms/business-operational-governance/?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "Operations Framework",
+                  "url": "https://www.process.st/operations-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search0turn0search5",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.brimco.io/terms/business-operational-governance/",
+                "https://www.brimco.io/terms/business-operational-governance/?utm_source=chatgpt.com",
+                "https://www.process.st/operations-framework/",
+                "https://www.process.st/operations-framework/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 4779,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 4811,
+              "has_images": false,
+              "matched_text": " ",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "sources": [
+                {
+                  "attribution": "Process Street",
+                  "title": "Operations Framework",
+                  "url": "https://www.process.st/operations-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "start_idx": 4811,
+              "type": "sources_footnote"
+            }
+          ],
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5",
+          "model_switcher_deny": [],
+          "parent_id": "338ca233-f86f-4c8a-8199-38f30a2af349",
+          "request_id": "723cee57-a3fc-48d2-a95f-9c388f63a6d9",
+          "resolved_model_slug": "gpt-5-5",
+          "safe_urls": [
+            "https://www.brimco.io/terms/business-operational-governance/",
+            "https://www.brimco.io/terms/business-operational-governance/?utm_source=chatgpt.com",
+            "https://www.process.st/operations-framework/",
+            "https://www.process.st/operations-framework/?utm_source=chatgpt.com",
+            "https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Financial-Services/dttl-fsi-US-FSI-Developinganeffectivegovernance-031913.pdf",
+            "https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Financial-Services/dttl-fsi-US-FSI-Developinganeffectivegovernance-031913.pdf?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "domain": "brimco.io",
+              "entries": [
+                {
+                  "attribution": "brimco.io",
+                  "pub_date": 1777420800,
+                  "ref_id": {
+                    "ref_index": 1,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "OPERATIONS FRAMEWORK  An Operations Framework provides a structured approach to managing an organization's daily activities, ensuring efficiency, consistency, and alignment with strategic objectives....",
+                  "title": "Operations Framework | Brimco",
+                  "type": "search_result",
+                  "url": "https://www.brimco.io/terms/operations-framework/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "brimco.io",
+                  "pub_date": 1777420800,
+                  "ref_id": {
+                    "ref_index": 5,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "BUSINESS OPERATIONAL GOVERNANCE  Business Operational Governance is a critical framework for directing and controlling an organization's daily operations to ensure strategic alignment, efficiency, an...",
+                  "title": "Business Operational Governance | Brimco",
+                  "type": "search_result",
+                  "url": "https://www.brimco.io/terms/business-operational-governance/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "brimco.io",
+                  "pub_date": 1777482251,
+                  "ref_id": {
+                    "ref_index": 9,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "OPERATIONAL GOVERNANCE SYSTEM  An Operational Governance System (OGS) is a framework of policies, processes, roles, and controls designed to guide and manage the execution of an organization's day-to...",
+                  "title": "Operational Governance System | Brimco",
+                  "type": "search_result",
+                  "url": "https://www.brimco.io/terms/operational-governance-system/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "chron.com",
+              "entries": [
+                {
+                  "attribution": "chron.com",
+                  "pub_date": 1317296100,
+                  "ref_id": {
+                    "ref_index": 2,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "WHAT IS AN OPERATIONAL FRAMEWORK IN BUSINESS?  By Lisa Magloff, Contributor  An operational framework is a guide to a company's policies, goals, standards, procedures and training. The framework sets...",
+                  "title": "What Is an Operational Framework in Business?",
+                  "type": "search_result",
+                  "url": "https://smallbusiness.chron.com/operational-framework-business-25852.html?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "microsoft.com",
+              "entries": [
+                {
+                  "attribution": "microsoft.com",
+                  "pub_date": 1731369600,
+                  "ref_id": {
+                    "ref_index": 3,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "TECHTALK: INTRODUCTION TO PROCESS GOVERNANCE  Feedback  Summarize this article for me  IN THIS ARTICLE  Process governance is a crucial aspect of business operations, ensuring that organizational pro...",
+                  "title": "TechTalk Introduction to process governance - Dynamics 365 | Microsoft Learn",
+                  "type": "search_result",
+                  "url": "https://learn.microsoft.com/en-us/dynamics365/guidance/techtalks/get-started-conduct-process-governance?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "bosframework.com",
+              "entries": [
+                {
+                  "attribution": "bosframework.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 4,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "AI IS WRITING YOUR SOFTWARE.  Who is governing how it gets built?  AI removed the constraint of code generation. It exposed the real constraint: governance at scale.  BOS is the operating system for...",
+                  "title": "BOS Framework — The Operating System for Software Delivery",
+                  "type": "search_result",
+                  "url": "https://bosframework.com/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "kuberno.com",
+              "entries": [
+                {
+                  "attribution": "kuberno.com",
+                  "pub_date": 1781136000,
+                  "ref_id": {
+                    "ref_index": 6,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "11th June 2026 GovOps  WHAT IS GOVERNANCE OPERATIONS, OR GOVOPS?  Image  GovOps, or governance operations, is the business discipline that applies operational structure, standardised workflows, and s...",
+                  "title": "What is Governance Operations, or GovOps? - Kuberno",
+                  "type": "search_result",
+                  "url": "https://kuberno.com/blog/2026/06/11/what-is-governance-operations-or-govops/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "safetyculture.com",
+              "entries": [
+                {
+                  "attribution": "safetyculture.com",
+                  "pub_date": 1777334400,
+                  "ref_id": {
+                    "ref_index": 7,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GOVERNANCE FRAMEWORK: A COMPLETE GUIDE FOR EFFECTIVE IMPLEMENTATION  Discover everything you need to know about governance frameworks, including key principles, types, and implementation steps to dri...",
+                  "title": "Governance Framework: An Essential Guide | SafetyCulture",
+                  "type": "search_result",
+                  "url": "https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "archives.gov",
+              "entries": [
+                {
+                  "attribution": "archives.gov",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 8,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "* BUSINESS REFERENCE MODEL (BRM)  “The Business Reference Model is a function-driven framework for describing the business operations of the Federal Government independent of the agencies that perfor...",
+                  "title": "Federal Enterprise Architecture",
+                  "type": "search_result",
+                  "url": "https://georgewbush-whitehouse.archives.gov/omb/egov/a-3-brm.html?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "finantrix.com",
+              "entries": [
+                {
+                  "attribution": "finantrix.com",
+                  "pub_date": 1748563200,
+                  "ref_id": {
+                    "ref_index": 10,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "WHAT IS A TARGET OPERATING MODEL (TOM) DOCUMENT? (STRUCTURE TEMPLATE)  A Target Operating Model (TOM) document defines how an organization will structure its operations, technology, processes, and go...",
+                  "title": "What Is a Target Operating Model (TOM) Document? (Structure Template) — Finantrix",
+                  "type": "search_result",
+                  "url": "https://www.finantrix.com/articles/what-is-a-target-operating-model-tom-document-structure-template?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "apptega.com",
+              "entries": [
+                {
+                  "attribution": "apptega.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 11,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Governance Framework  TABLE OF CONTENT  GOVERNANCE FRAMEWORK  WHAT IS A GOVERNANCE FRAMEWORK  A governance framework is a collection of policies, roles, processes, standards, and metrics that an orga...",
+                  "title": "Governance Framework",
+                  "type": "search_result",
+                  "url": "https://www.apptega.com/glossary/governance-framework?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            }
+          ],
+          "turn_exchange_id": "bd67efe5-fa46-4616-a0a5-1e2f1997daa9",
+          "working_turn_id": "bd67efe5-fa46-4616-a0a5-1e2f1997daa9"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524385.265768,
+        "weight": 1
+      },
+      "parent": "4af691ff-b964-417e-ac69-fe27931f5da0"
+    },
+    "client-created-root": {
+      "children": [
+        "4c4f95ca-c446-42bf-8749-5b3e2d28c4ba"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://www.brimco.io/terms/business-operational-governance/",
+    "https://www.statefarm.com",
+    "https://docs.google.com/document/d/",
+    "https://www.process.st/operations-framework/",
+    "https://www.process.st/operations-framework/?utm_source=chatgpt.com",
+    "https://github.com/openclaw/openclaw",
+    "https://www.openai.com",
+    "https://www.progressive.com",
+    "https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Financial-Services/dttl-fsi-US-FSI-Developinganeffectivegovernance-031913.pdf?utm_source=chatgpt.com",
+    "https://www.brimco.io/terms/business-operational-governance/?utm_source=chatgpt.com",
+    "https://www2.deloitte.com/content/dam/Deloitte/global/Documents/Financial-Services/dttl-fsi-US-FSI-Developinganeffectivegovernance-031913.pdf",
+    "https://www.apple.com/"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "BGF 04 Operations",
+  "update_time": 1785524400.711499,
+  "voice": null
+}

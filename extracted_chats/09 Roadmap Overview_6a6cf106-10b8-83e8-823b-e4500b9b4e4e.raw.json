@@ -1,0 +1,661 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "6a6cf106-10b8-83e8-823b-e4500b9b4e4e",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "create_time": 1785524493.275194,
+  "current_node": "e4c86a69-389e-429a-b0ca-0f1e8c10e491",
+  "default_model_slug": "auto",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "17c1e37b-5a4c-4260-9e2a-bfd696aba08f": {
+      "children": [
+        "e4c86a69-389e-429a-b0ca-0f1e8c10e491"
+      ],
+      "id": "17c1e37b-5a4c-4260-9e2a-bfd696aba08f",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1785524493.846445,
+        "end_turn": null,
+        "id": "17c1e37b-5a4c-4260-9e2a-bfd696aba08f",
+        "metadata": {
+          "can_save": false,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "auto",
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "message_type": "next",
+          "model_adjustments": [
+            "auto:smaller_model:reached_message_cap"
+          ],
+          "model_slug": "gpt-5-5-mini",
+          "model_switcher_deny": [],
+          "parent_id": "0ca13d32-7423-4532-b3d9-157beeba9014",
+          "request_id": "712e23b1-143e-46a4-bf56-345068edda81",
+          "resolved_model_slug": "gpt-5-5-mini",
+          "turn_exchange_id": "bc43ebc8-0433-4f8d-a04f-f3cabf9e68c2",
+          "working_turn_id": "bc43ebc8-0433-4f8d-a04f-f3cabf9e68c2"
+        },
+        "recipient": "web",
+        "status": "finished_successfully",
+        "update_time": 1785524493.846445,
+        "weight": 1
+      },
+      "parent": "7b4d9a47-6122-4718-b022-64ee55b4d767"
+    },
+    "7b4d9a47-6122-4718-b022-64ee55b4d767": {
+      "children": [
+        "17c1e37b-5a4c-4260-9e2a-bfd696aba08f"
+      ],
+      "id": "7b4d9a47-6122-4718-b022-64ee55b4d767",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "09_Roadmap"
+          ]
+        },
+        "create_time": 1785524492.683,
+        "end_turn": null,
+        "id": "7b4d9a47-6122-4718-b022-64ee55b4d767",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "712e23b1-143e-46a4-bf56-345068edda81",
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "bc43ebc8-0433-4f8d-a04f-f3cabf9e68c2",
+          "working_turn_id": "bc43ebc8-0433-4f8d-a04f-f3cabf9e68c2"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524517.099814,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "client-created-root": {
+      "children": [
+        "7b4d9a47-6122-4718-b022-64ee55b4d767"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    },
+    "e4c86a69-389e-429a-b0ca-0f1e8c10e491": {
+      "children": [],
+      "id": "e4c86a69-389e-429a-b0ca-0f1e8c10e491",
+      "message": {
+        "author": {
+          "metadata": {
+            "real_author": "tool:web"
+          },
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "# 09_Roadmap — Business Governance Framework (BGF)\n\nThis chat defines the **Roadmap Subsystem** of the Business Governance Framework. The Roadmap subsystem governs how BGF evolves over time: sequencing capabilities, managing maturity growth, prioritizing initiatives, and ensuring that governance itself remains adaptive.\n\nA governance framework is not a static document; it is an operating system for decision-making that must evolve with organizational needs, risks, technology, and strategy. citeturn0search0turn0search4\n\n---\n\n# 09_Roadmap Purpose\n\nThe Roadmap subsystem answers:\n\n- **Where is BGF going?**\n- **What capabilities must be built next?**\n- **What dependencies exist between subsystems?**\n- **How do we measure maturity?**\n- **How do we prevent uncontrolled growth or governance decay?**\n\nThe Roadmap subsystem transforms governance strategy into an executable evolution plan.\n\n---\n\n# Roadmap Position in BGF Architecture\n\n```\nBusiness Governance Framework\n\n00 Governance Structure\n        |\n        |\n01 Roles\n        |\n02 Authority\n        |\n03 Policies\n        |\n04 Operations\n        |\n05 Knowledge\n        |\n06 Compliance\n        |\n07 AI\n        |\n08 Implementation\n        |\n09 Roadmap  <-- Evolution Control Layer\n```\n\nThe Roadmap subsystem sits above implementation because it controls **future state planning**, not daily execution.\n\n---\n\n# Core Principles\n\n## 1. Governance Evolves Incrementally\n\nBGF should not attempt to build every capability immediately.\n\nRoadmap stages should introduce:\n\n- foundational controls\n- operational capabilities\n- automation\n- intelligence\n- optimization\n\nThis follows the principle that governance programs mature through iterative implementation rather than one-time creation. citeturn0search9\n\n---\n\n## 2. Strategy Drives Roadmap\n\nThe roadmap must always connect:\n\n```\nVision\n  ↓\nBusiness Objectives\n  ↓\nGovernance Requirements\n  ↓\nCapabilities\n  ↓\nImplementation Work\n  ↓\nMeasured Outcomes\n```\n\nA roadmap is not a task list. It is the controlled progression toward a target operating model. citeturn0search8\n\n---\n\n## 3. Capability Before Complexity\n\nBGF should prioritize:\n\n1. Clear authority\n2. Defined roles\n3. Repeatable processes\n4. Knowledge management\n5. Compliance validation\n6. Automation\n7. AI augmentation\n\nAutomation and AI should enhance governance—not replace missing governance foundations.\n\n---\n\n# Roadmap Lifecycle Model\n\n## Phase 0 — Foundation\n\n**Objective:** Establish governance identity.\n\nDeliverables:\n\n- Governance charter\n- Framework definition\n- Subsystem architecture\n- Core terminology\n- Ownership model\n\nStatus:\n\n✅ Designed\n\n---\n\n# Phase 1 — Structural Governance\n\n**Objective:** Define how decisions happen.\n\nSubsystems:\n\n- 00 Governance Structure\n- 01 Roles\n- 02 Authority\n\nCapabilities:\n\n- organizational hierarchy\n- responsibility assignment\n- decision rights\n- escalation paths\n\nOutputs:\n\n```\nWho decides?\nWho approves?\nWho executes?\nWho audits?\n```\n\n---\n\n# Phase 2 — Operational Governance\n\n**Objective:** Turn governance into repeatable operations.\n\nSubsystems:\n\n- 03 Policies\n- 04 Operations\n\nCapabilities:\n\n- workflows\n- procedures\n- lifecycle management\n- operational controls\n\nOutputs:\n\n- SOPs\n- governance workflows\n- approval chains\n- operational metrics\n\n---\n\n# Phase 3 — Knowledge Governance\n\n**Objective:** Create organizational memory.\n\nSubsystem:\n\n- 05 Knowledge\n\nCapabilities:\n\n- knowledge repository\n- documentation standards\n- version control\n- institutional memory\n\nOutputs:\n\n```\nDecision →\nReason →\nEvidence →\nPolicy →\nOutcome\n```\n\n---\n\n# Phase 4 — Compliance Governance\n\n**Objective:** Validate governance effectiveness.\n\nSubsystem:\n\n- 06 Compliance\n\nCapabilities:\n\n- audits\n- assessments\n- controls\n- reporting\n\nOutputs:\n\n- compliance dashboards\n- risk registers\n- evidence trails\n\n---\n\n# Phase 5 — Intelligent Governance\n\n**Objective:** Introduce AI-supported governance.\n\nSubsystem:\n\n- 07 AI\n\nCapabilities:\n\n- governance assistants\n- policy analysis\n- risk detection\n- knowledge retrieval\n- automated reporting\n\nAI governance requires clear separation between model oversight and human accountability. citeturn0news12\n\n---\n\n# Phase 6 — Implementation Platform\n\n**Objective:** Deploy BGF as an operational system.\n\nSubsystem:\n\n- 08 Implementation\n\nCapabilities:\n\n- software architecture\n- repositories\n- tooling\n- integrations\n- deployment processes\n\nOutputs:\n\n- functioning governance platform\n- automated workflows\n- operational interfaces\n\n---\n\n# Phase 7 — Continuous Evolution\n\n**Objective:** Maintain long-term viability.\n\nSubsystem:\n\n- 09 Roadmap\n\nCapabilities:\n\n- maturity assessment\n- prioritization\n- strategic planning\n- innovation management\n\n---\n\n# BGF Maturity Model\n\n## Level 0 — Undefined\n\nCharacteristics:\n\n- informal decisions\n- undocumented processes\n- tribal knowledge\n\n---\n\n## Level 1 — Documented\n\nCharacteristics:\n\n- roles identified\n- policies written\n- basic ownership assigned\n\n---\n\n## Level 2 — Managed\n\nCharacteristics:\n\n- repeatable workflows\n- governance meetings\n- controlled changes\n\n---\n\n## Level 3 — Integrated\n\nCharacteristics:\n\n- systems connected\n- compliance measured\n- knowledge centralized\n\n---\n\n## Level 4 — Automated\n\nCharacteristics:\n\n- workflows automated\n- monitoring active\n- reporting generated\n\n---\n\n## Level 5 — Adaptive\n\nCharacteristics:\n\n- AI-assisted decisions\n- predictive governance\n- continuous optimization\n\n---\n\n# Roadmap Artifacts\n\nThe Roadmap subsystem maintains:\n\n## Strategic Roadmap\n\nDefines:\n\n- long-term direction\n- major capability milestones\n- investment priorities\n\n---\n\n## Capability Matrix\n\nExample:\n\n| Capability | Current | Target | Priority |\n|-|-|-|-|\n| Roles | Defined | Automated | High |\n| Policies | Documented | Dynamic | High |\n| Compliance | Manual | Continuous | Medium |\n| Knowledge | Centralized | Intelligent | High |\n| AI | Experimental | Integrated | Future |\n\n---\n\n## Dependency Map\n\nExample:\n\n```\nAuthority\n   ↓\nPolicies\n   ↓\nOperations\n   ↓\nKnowledge\n   ↓\nAI Automation\n```\n\n---\n\n# Roadmap Governance Rules\n\nThe Roadmap subsystem itself requires governance.\n\n## Change Requests\n\nAny roadmap change requires:\n\n- justification\n- impact analysis\n- dependency review\n- approval authority\n\n---\n\n## Prioritization Criteria\n\nEach initiative scored by:\n\n| Factor | Question |\n|-|-|\n| Strategic Value | Does it advance BGF goals? |\n| Risk Reduction | Does it improve control? |\n| Dependency | Does another capability require it? |\n| Effort | What resources are needed? |\n| Sustainability | Can it operate long-term? |\n\n---\n\n# Initial BGF Roadmap\n\n## Immediate Build\n\nPriority:\n\n1. Complete subsystem definitions\n2. Establish relationships between subsystems\n3. Define governance vocabulary\n4. Create architecture diagrams\n5. Create local repository structure\n\n---\n\n## Near-Term Build\n\nPriority:\n\n1. Implement documentation standards\n2. Build governance database model\n3. Create policy lifecycle\n4. Create role/authority mapping\n5. Establish compliance tracking\n\n---\n\n## Medium-Term Build\n\nPriority:\n\n1. Build governance application\n2. Add workflow engine\n3. Add knowledge subsystem\n4. Add audit capabilities\n5. Add automation layer\n\n---\n\n## Long-Term Vision\n\nBGF becomes:\n\n```\nA self-improving governance operating system\n\nthat manages:\n\nPeople\n+\nProcesses\n+\nKnowledge\n+\nCompliance\n+\nAI Systems\n```\n\n---\n\n# Roadmap Success Criteria\n\nBGF succeeds when:\n\n- decisions have traceable authority\n- policies are connected to operations\n- knowledge is preserved\n- compliance is measurable\n- AI operates within governance boundaries\n- improvements happen continuously\n\n---\n\n**09_Roadmap is now defined as the evolution control layer for the Business Governance Framework.** It completes the initial BGF subsystem architecture:\n\n```\n00 Governance\n01 Roles\n02 Authority\n03 Policies\n04 Operations\n05 Knowledge\n06 Compliance\n07 AI\n08 Implementation\n09 Roadmap\n```\n\nciteturn0search4turn0search9"
+          ]
+        },
+        "create_time": 1785524495.376937,
+        "end_turn": true,
+        "id": "e4c86a69-389e-429a-b0ca-0f1e8c10e491",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "uy12cu",
+              "preview_language": null,
+              "previewable": false
+            },
+            "1": {
+              "edited": false,
+              "id": "cbjxl1",
+              "preview_language": null,
+              "previewable": false
+            },
+            "2": {
+              "edited": false,
+              "id": "dvhh3l",
+              "preview_language": null,
+              "previewable": false
+            },
+            "3": {
+              "edited": false,
+              "id": "rqh31k",
+              "preview_language": null,
+              "previewable": false
+            },
+            "4": {
+              "edited": false,
+              "id": "ndg5v1",
+              "preview_language": null,
+              "previewable": false
+            },
+            "5": {
+              "edited": false,
+              "id": "v3sxzn",
+              "preview_language": null,
+              "previewable": false
+            },
+            "6": {
+              "edited": false,
+              "id": "wu8lx2",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [
+            {
+              "alt": "([SafetyCulture](https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework?utm_source=chatgpt.com))",
+              "end_idx": 527,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "SafetyCulture",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1777334400,
+                  "refs": [
+                    {
+                      "ref_index": 0,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 4,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "GRC Management Consultancy",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "How to build a corporate governance framework: a step-by-step guide",
+                      "url": "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "Governance Framework: An Essential Guide | SafetyCulture",
+                  "url": "https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search0turn0search4",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide",
+                "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com",
+                "https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework",
+                "https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework?utm_source=chatgpt.com"
+              ],
+              "start_idx": 495,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([Solita](https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/?utm_source=chatgpt.com))",
+              "end_idx": 1760,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "Solita",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1770163200,
+                  "refs": [
+                    {
+                      "ref_index": 9,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [],
+                  "title": "How to build a data governance framework: A step-by-step implementation guide - Solita",
+                  "url": "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search9",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/",
+                "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 1741,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([Aha!](https://www.aha.io/roadmapping/guide/roadmap/business-roadmap?utm_source=chatgpt.com))",
+              "end_idx": 2078,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "Aha!",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 8,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [],
+                  "title": "Business Roadmaps: Best Practices for Strategic Planning",
+                  "url": "https://www.aha.io/roadmapping/guide/roadmap/business-roadmap?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search8",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.aha.io/roadmapping/guide/roadmap/business-roadmap",
+                "https://www.aha.io/roadmapping/guide/roadmap/business-roadmap?utm_source=chatgpt.com"
+              ],
+              "start_idx": 2059,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([theaustralian.com.au](https://www.theaustralian.com.au/business/tech-journal/govern-ai-before-it-governs-you/news-story/f9f552cb3c56d6a3ed0968de1280dc2b?utm_source=chatgpt.com))",
+              "end_idx": 4146,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "theaustralian.com.au",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1785160800,
+                  "refs": [
+                    {
+                      "ref_index": 12,
+                      "ref_type": "news",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "The article \"Govern AI before It Governs You,\" published in the WSJ CIO Journal on July 27, 2026, emphasizes the importance of strong AI governance by corporate boards to ensure accountability, risk oversight, and measurable value creation. Drawing on a Deloitte Global survey, it highlights that 66% of C-suite and board members see open communication as key to organizational resilience, and 71% favor strategic risk oversight and scenario planning. As organizations integrate AI more deeply into core functions, five key governance priorities are outlined:\n\n1. Manage AI as a portfolio of enterprise capabilities.\n2. Separate model governance from decision accountability.\n3. Treat third-party AI as a source of enterprise risk.\n4. Set proportional risk tiering based on system impact.\n5. Require AI value to be measurable and reported through operating metrics.\n\nThe article also defines a practical AI governance structure with layered oversight, including board strategy, an executive AI council, clear decision accountability, model/data governance, and third-party controls. Boards are urged to ask targeted questions assessing AI impact, authority, third-party exposure, value reporting, and accountability. The piece concludes that successful AI integration hinges not on experimentation, but on early implementation of sound governance frameworks.",
+                  "supporting_websites": [],
+                  "title": "Govern AI before It governs you",
+                  "url": "https://www.theaustralian.com.au/business/tech-journal/govern-ai-before-it-governs-you/news-story/f9f552cb3c56d6a3ed0968de1280dc2b?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0news12",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.theaustralian.com.au/business/tech-journal/govern-ai-before-it-governs-you/news-story/f9f552cb3c56d6a3ed0968de1280dc2b",
+                "https://www.theaustralian.com.au/business/tech-journal/govern-ai-before-it-governs-you/news-story/f9f552cb3c56d6a3ed0968de1280dc2b?utm_source=chatgpt.com"
+              ],
+              "start_idx": 4128,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([GRC Management Consultancy](https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com))",
+              "end_idx": 7891,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "GRC Management Consultancy",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1784678400,
+                  "refs": [
+                    {
+                      "ref_index": 4,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 9,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "Solita",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "How to build a data governance framework: A step-by-step implementation guide - Solita",
+                      "url": "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "How to build a corporate governance framework: a step-by-step guide",
+                  "url": "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search4turn0search9",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide",
+                "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com",
+                "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/",
+                "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 7859,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 7891,
+              "has_images": false,
+              "matched_text": " ",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "sources": [
+                {
+                  "attribution": "SafetyCulture",
+                  "title": "Governance Framework: An Essential Guide | SafetyCulture",
+                  "url": "https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "Solita",
+                  "title": "How to build a data governance framework: A step-by-step implementation guide - Solita",
+                  "url": "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "Aha!",
+                  "title": "Business Roadmaps: Best Practices for Strategic Planning",
+                  "url": "https://www.aha.io/roadmapping/guide/roadmap/business-roadmap?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "theaustralian.com.au",
+                  "title": "Govern AI before It governs you",
+                  "url": "https://www.theaustralian.com.au/business/tech-journal/govern-ai-before-it-governs-you/news-story/f9f552cb3c56d6a3ed0968de1280dc2b?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "GRC Management Consultancy",
+                  "title": "How to build a corporate governance framework: a step-by-step guide",
+                  "url": "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com"
+                }
+              ],
+              "start_idx": 7891,
+              "type": "sources_footnote"
+            }
+          ],
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "is_complete": true,
+          "message_type": "next",
+          "model_adjustments": [
+            "auto:smaller_model:reached_message_cap"
+          ],
+          "model_slug": "gpt-5-5-mini",
+          "model_switcher_deny": [],
+          "parent_id": "c18e01c6-1221-4127-8048-9cd6f77719c6",
+          "request_id": "712e23b1-143e-46a4-bf56-345068edda81",
+          "resolved_model_slug": "gpt-5-5-mini",
+          "safe_urls": [
+            "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide",
+            "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com",
+            "https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework",
+            "https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework?utm_source=chatgpt.com",
+            "https://www.aha.io/roadmapping/guide/roadmap/business-roadmap",
+            "https://www.aha.io/roadmapping/guide/roadmap/business-roadmap?utm_source=chatgpt.com",
+            "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/",
+            "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/?utm_source=chatgpt.com",
+            "https://www.theaustralian.com.au/business/tech-journal/govern-ai-before-it-governs-you/news-story/f9f552cb3c56d6a3ed0968de1280dc2b",
+            "https://www.theaustralian.com.au/business/tech-journal/govern-ai-before-it-governs-you/news-story/f9f552cb3c56d6a3ed0968de1280dc2b?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "domain": "deloitte.com",
+              "entries": [
+                {
+                  "attribution": "deloitte.com",
+                  "pub_date": 1734048000,
+                  "ref_id": {
+                    "ref_index": 1,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Perspective: Framing the future of corporate governance  Image  Perspective  13 Dec 2024  FRAMING THE FUTURE OF CORPORATE GOVERNANCE  THE DELOITTE GOVERNANCE FRAMEWORK  Download the PDF  Download PDF...",
+                  "title": "The Future of Board Governance Framework | Deloitte US",
+                  "type": "search_result",
+                  "url": "https://www.deloitte.com/us/en/programs/center-for-board-effectiveness/articles/framing-the-future-of-corporate-governance-deloitte-governance-framework.html?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "legalclarity.org",
+              "entries": [
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1779753600,
+                  "ref_id": {
+                    "ref_index": 2,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GOVERNANCE FRAMEWORKS: TYPES, COMPONENTS, AND REQUIREMENTS  Learn what governance frameworks are, how they differ across corporate, IT, ESG, and AI contexts, and what legal requirements shape how org...",
+                  "title": "Governance Frameworks: Types, Components, and Requirements - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/governance-frameworks-types-components-and-requirements/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "microsoft.com",
+              "entries": [
+                {
+                  "attribution": "microsoft.com",
+                  "pub_date": 1735516800,
+                  "ref_id": {
+                    "ref_index": 3,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "MICROSOFT FABRIC ADOPTION ROADMAP: GOVERNANCE  Feedback  Summarize this article for me  IN THIS ARTICLE  Note  This article forms part of the Microsoft Fabric adoption roadmap series of articles. For...",
+                  "title": "Microsoft Fabric adoption roadmap: Governance - Power BI | Microsoft Learn",
+                  "type": "search_result",
+                  "url": "https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-governance?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "microsoft.com",
+                  "pub_date": 1735516800,
+                  "ref_id": {
+                    "ref_index": 5,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Note  Access to this page requires authorization. You can try signing in or changing directories.  Access to this page requires authorization. You can try changing directories.  MICROSOFT FABRIC ADOP...",
+                  "title": "Microsoft Fabric adoption roadmap: Business alignment - Power BI | Microsoft Learn",
+                  "type": "search_result",
+                  "url": "https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-business-alignment?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "riskpublishing.com",
+              "entries": [
+                {
+                  "attribution": "riskpublishing.com",
+                  "pub_date": 1781568000,
+                  "ref_id": {
+                    "ref_index": 6,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GRC FRAMEWORK: HOW TO BUILD AN INTEGRATED GOVERNANCE, RISK, AND COMPLIANCE PROGRAM  June 16, 2026  Image: Photo of author  Written By Chris Ekai  Image: GRC Framework: How to Build an Integrated Gove...",
+                  "title": "GRC Framework: How To Build An Integrated Governance, Risk, And Compliance Program",
+                  "type": "search_result",
+                  "url": "https://riskpublishing.com/grc-framework-guide/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "advisori.de",
+              "entries": [
+                {
+                  "attribution": "advisori.de",
+                  "pub_date": 1776816000,
+                  "ref_id": {
+                    "ref_index": 7,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "DATA GOVERNANCE FRAMEWORK: STRUCTURE, ROLES, AND BEST PRACTICES FOR ENTERPRISE DATA QUALITY  Image: Boris Friedrich  Boris Friedrich  22. April 2026  14 min read  Image: Data Governance Framework: St...",
+                  "title": "Data Governance Framework: Roles & Best Practices | ADVISORI | ADVISORI Blog",
+                  "type": "search_result",
+                  "url": "https://www.advisori.de/en/blog/data-governance-framework-structure-best-practices?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "data-pilot.com",
+              "entries": [
+                {
+                  "attribution": "data-pilot.com",
+                  "pub_date": 1779148800,
+                  "ref_id": {
+                    "ref_index": 10,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "DATA GOVERNANCE ROADMAP: A PRACTICAL GUIDE  * By: Anam Jalil * Published: May 19, 2026  Table of Contents    Image: Data Governance Roadmap: A Practical Guide  Most data governance programs fail for...",
+                  "title": "Data Governance Roadmap: A Practical Guide — Data Pilot",
+                  "type": "search_result",
+                  "url": "https://data-pilot.com/blog/data-governance-roadmap/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "techtarget.com",
+              "entries": [
+                {
+                  "attribution": "techtarget.com",
+                  "pub_date": 1724716800,
+                  "ref_id": {
+                    "ref_index": 11,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "SUCCESSFUL DATA OPERATIONS FOLLOW A DATA GOVERNANCE ROADMAP  IMPLEMENTING A DATA GOVERNANCE STRATEGY REQUIRES A ROADMAP TO KEEP EVERYONE ON TRACK AND OVERCOME CHALLENGES. FOLLOW EIGHT KEY STEPS FOR B...",
+                  "title": "Successful data operations follow a data governance roadmap | TechTarget",
+                  "type": "search_result",
+                  "url": "https://www.techtarget.com/searchDataManagement/tip/Successful-data-operations-follow-a-data-governance-roadmap?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            }
+          ],
+          "turn_exchange_id": "bc43ebc8-0433-4f8d-a04f-f3cabf9e68c2",
+          "working_turn_id": "bc43ebc8-0433-4f8d-a04f-f3cabf9e68c2"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524505.187607,
+        "weight": 1
+      },
+      "parent": "17c1e37b-5a4c-4260-9e2a-bfd696aba08f"
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://www.aha.io/roadmapping/guide/roadmap/business-roadmap?utm_source=chatgpt.com",
+    "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com",
+    "https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework",
+    "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide",
+    "https://www.statefarm.com",
+    "https://www.theaustralian.com.au/business/tech-journal/govern-ai-before-it-governs-you/news-story/f9f552cb3c56d6a3ed0968de1280dc2b?utm_source=chatgpt.com",
+    "https://www.theaustralian.com.au/business/tech-journal/govern-ai-before-it-governs-you/news-story/f9f552cb3c56d6a3ed0968de1280dc2b",
+    "https://docs.google.com/document/d/",
+    "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/?utm_source=chatgpt.com",
+    "https://www.solita.fi/blogs/how-to-build-a-data-governance-framework-a-step-by-step-implementation-guide/",
+    "https://www.aha.io/roadmapping/guide/roadmap/business-roadmap",
+    "https://www.openai.com",
+    "https://github.com/openclaw/openclaw",
+    "https://www.progressive.com",
+    "https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework?utm_source=chatgpt.com"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "09 Roadmap Overview",
+  "update_time": 1785524517.201492,
+  "voice": null
+}

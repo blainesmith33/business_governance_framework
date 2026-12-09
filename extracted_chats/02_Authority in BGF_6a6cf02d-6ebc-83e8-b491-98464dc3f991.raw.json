@@ -1,0 +1,553 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "6a6cf02d-6ebc-83e8-b491-98464dc3f991",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "create_time": 1785524277.945444,
+  "current_node": "e0215c59-c041-4154-a30d-727fe0bad0ae",
+  "default_model_slug": "auto",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "77db4c69-d055-4a33-a9bf-559872c7793b": {
+      "children": [
+        "e0215c59-c041-4154-a30d-727fe0bad0ae"
+      ],
+      "id": "77db4c69-d055-4a33-a9bf-559872c7793b",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1785524278.49273,
+        "end_turn": null,
+        "id": "77db4c69-d055-4a33-a9bf-559872c7793b",
+        "metadata": {
+          "can_save": false,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "auto",
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "message_type": "next",
+          "model_slug": "gpt-5-5",
+          "model_switcher_deny": [],
+          "parent_id": "b52470ba-05b5-47df-9324-d32c97658d73",
+          "request_id": "3ee61739-392a-49d5-b66f-bf6c71bb5941",
+          "resolved_model_slug": "gpt-5-5",
+          "turn_exchange_id": "d987be18-ec80-4cb5-bf34-be029f79d566",
+          "working_turn_id": "d987be18-ec80-4cb5-bf34-be029f79d566"
+        },
+        "recipient": "web",
+        "status": "finished_successfully",
+        "update_time": 1785524278.49273,
+        "weight": 1
+      },
+      "parent": "920d4458-378e-4814-93c2-17f2b04329aa"
+    },
+    "920d4458-378e-4814-93c2-17f2b04329aa": {
+      "children": [
+        "77db4c69-d055-4a33-a9bf-559872c7793b"
+      ],
+      "id": "920d4458-378e-4814-93c2-17f2b04329aa",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "02_Authority in BGF"
+          ]
+        },
+        "create_time": 1785524277.386,
+        "end_turn": null,
+        "id": "920d4458-378e-4814-93c2-17f2b04329aa",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "3ee61739-392a-49d5-b66f-bf6c71bb5941",
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "d987be18-ec80-4cb5-bf34-be029f79d566",
+          "working_turn_id": "d987be18-ec80-4cb5-bf34-be029f79d566"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524295.752066,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "client-created-root": {
+      "children": [
+        "920d4458-378e-4814-93c2-17f2b04329aa"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    },
+    "e0215c59-c041-4154-a30d-727fe0bad0ae": {
+      "children": [],
+      "id": "e0215c59-c041-4154-a30d-727fe0bad0ae",
+      "message": {
+        "author": {
+          "metadata": {
+            "real_author": "tool:web"
+          },
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Excellent. We'll treat **02_Authority** as the subsystem that defines **who has the legal and operational right to make decisions** within the Business Governance Framework (BGF). This subsystem sits between **01_Roles** (\"who exists\") and the policies/protocols that govern their behavior.\n\n## 02_Authority\n\n**Purpose**\n\nDefine, document, delegate, and verify every authority granted within the business. Authority is not the same as responsibility.\n\n- **Role** = what someone is.\n- **Responsibility** = what they are expected to accomplish.\n- **Authority** = what they are permitted to decide or approve.\n- **Accountability** = who answers if something goes wrong.\n\nA mature governance framework explicitly separates these concepts to avoid ambiguity. citeturn0search0turn0search7\n\n---\n\n## Objectives\n\n- Define every source of authority.\n- Prevent unauthorized decisions.\n- Document delegation of authority.\n- Create clear approval chains.\n- Support automation by making authority machine-readable.\n\n---\n\n## Scope\n\n### Organizational Authority\n\nDefines authority granted by the business itself.\n\nExamples:\n\n- Owner\n- CEO\n- COO\n- Department Head\n- Project Manager\n- Team Lead\n\n---\n\n### Functional Authority\n\nAuthority limited to a specific function.\n\nExamples:\n\nMarketing Manager may approve:\n\n- campaigns\n- advertising\n- marketing budget\n\nbut cannot\n\n- hire staff\n- approve payroll\n- modify accounting records\n\n---\n\n### Financial Authority\n\nDefines monetary approval limits.\n\nExample\n\n| Role | Approval Limit |\n|--------|---------------:|\n| Owner | Unlimited |\n| Director | $50,000 |\n| Manager | $5,000 |\n| Team Lead | $500 |\n\n---\n\n### Operational Authority\n\nAuthority to make operational decisions.\n\nExamples\n\n- deploy software\n- publish website\n- release product\n- approve inventory\n- schedule employees\n\n---\n\n### Policy Authority\n\nWho may\n\n- create policy\n- modify policy\n- retire policy\n- approve exceptions\n\n---\n\n### Information Authority\n\nWho may\n\n- read\n- edit\n- publish\n- archive\n- destroy\n\nbusiness information.\n\n---\n\n### AI Authority\n\nCritical for an AI-assisted business.\n\nDefines:\n\nWhat AI may\n\n- recommend\n- generate\n- classify\n- automate\n\nversus what requires human approval.\n\nFor example:\n\nAI may\n\n✔ Draft policy\n\nHuman must\n\n✔ Approve policy\n\nAI may\n\n✔ Generate invoices\n\nHuman approves\n\n✔ Payment\n\nThis follows the governance principle of separating an AI system's technical capability from the authority it is actually granted. citeturn0academia13turn0academia18\n\n---\n\n## Core Documents\n\n- Authority Charter\n- Delegation Matrix\n- Approval Matrix\n- Decision Rights Register\n- Signature Authority Register\n- Spending Authority Matrix\n- Escalation Matrix\n- AI Authority Matrix\n\n---\n\n## Data Model\n\nEach authority should include fields such as:\n\n- Authority ID\n- Name\n- Description\n- Authority Type\n- Granted By\n- Assigned To (Role)\n- Scope\n- Constraints\n- Financial Limits\n- Geographic Limits\n- Effective Date\n- Expiration Date\n- Review Cycle\n- Status\n- Evidence\n- Related Policies\n\n---\n\n## Relationships\n\nThis subsystem depends on:\n\n- **00_Governance**\n- **01_Roles**\n\nAnd is used by:\n\n- **03_Policies**\n- **04_Decisions**\n- **05_Processes**\n- **06_Compliance**\n- **07_Automation**\n\n---\n\n## Guiding Principle\n\nA concise rule for the framework:\n\n> **Authority grants the right to decide. Responsibility assigns the duty to act. Accountability requires ownership of outcomes. Delegation transfers authority, but accountability remains with the delegating authority unless explicitly reassigned.**\n\nThis separation is a foundational element of effective governance frameworks because it makes decision rights, oversight, and accountability explicit rather than implicit. citeturn0search0turn0search7\n\nFor BGF, I would make **02_Authority** the canonical source of truth for all decision rights, so every policy, process, automation, and AI agent can determine not just **what** can be done, but **who is authorized** to approve or perform it."
+          ]
+        },
+        "create_time": 1785524279.289588,
+        "end_turn": true,
+        "id": "e0215c59-c041-4154-a30d-727fe0bad0ae",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [
+            {
+              "alt": "([GRC Management Consultancy](https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com))",
+              "end_idx": 786,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "GRC Management Consultancy",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1784678400,
+                  "refs": [
+                    {
+                      "ref_index": 0,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 7,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "CoreStream GRC",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "Governance roles & responsibilities definition I CoreStream GRC",
+                      "url": "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "How to build a corporate governance framework: a step-by-step guide",
+                  "url": "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search0turn0search7",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/",
+                "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/?utm_source=chatgpt.com",
+                "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide",
+                "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com"
+              ],
+              "start_idx": 754,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([arXiv](https://arxiv.org/abs/2607.23438?utm_source=chatgpt.com))",
+              "end_idx": 2490,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "arXiv",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1785036733,
+                  "refs": [
+                    {
+                      "ref_index": 13,
+                      "ref_type": "academia",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 18,
+                      "ref_type": "academia",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "arXiv",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "Overlaying Governance: A Compositional Authorization Framework for Delegation and Scope in Agentic AI",
+                      "url": "https://arxiv.org/abs/2606.03518?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "Separating Capability from Permission: A Governance Framework for Agentic AI Autonomy Levels",
+                  "url": "https://arxiv.org/abs/2607.23438?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0academia13turn0academia18",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://arxiv.org/abs/2606.03518",
+                "https://arxiv.org/abs/2606.03518?utm_source=chatgpt.com",
+                "https://arxiv.org/abs/2607.23438",
+                "https://arxiv.org/abs/2607.23438?utm_source=chatgpt.com"
+              ],
+              "start_idx": 2452,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([GRC Management Consultancy](https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com))",
+              "end_idx": 3726,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "GRC Management Consultancy",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1784678400,
+                  "refs": [
+                    {
+                      "ref_index": 0,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 7,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "CoreStream GRC",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "Governance roles & responsibilities definition I CoreStream GRC",
+                      "url": "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "How to build a corporate governance framework: a step-by-step guide",
+                  "url": "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search0turn0search7",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/",
+                "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/?utm_source=chatgpt.com",
+                "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide",
+                "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com"
+              ],
+              "start_idx": 3694,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 3969,
+              "has_images": false,
+              "matched_text": " ",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "sources": [
+                {
+                  "attribution": "GRC Management Consultancy",
+                  "title": "How to build a corporate governance framework: a step-by-step guide",
+                  "url": "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "arXiv",
+                  "title": "Separating Capability from Permission: A Governance Framework for Agentic AI Autonomy Levels",
+                  "url": "https://arxiv.org/abs/2607.23438?utm_source=chatgpt.com"
+                }
+              ],
+              "start_idx": 3969,
+              "type": "sources_footnote"
+            }
+          ],
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5",
+          "model_switcher_deny": [],
+          "parent_id": "16f2af5a-264b-485c-9f2a-f1b288729c0c",
+          "request_id": "3ee61739-392a-49d5-b66f-bf6c71bb5941",
+          "resolved_model_slug": "gpt-5-5",
+          "safe_urls": [
+            "https://arxiv.org/abs/2606.03518",
+            "https://arxiv.org/abs/2606.03518?utm_source=chatgpt.com",
+            "https://arxiv.org/abs/2607.23438",
+            "https://arxiv.org/abs/2607.23438?utm_source=chatgpt.com",
+            "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/",
+            "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/?utm_source=chatgpt.com",
+            "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide",
+            "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "domain": "legalclarity.org",
+              "entries": [
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1780185600,
+                  "ref_id": {
+                    "ref_index": 1,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GOVERNANCE STRUCTURE DEFINED: ROLES, RULES, AND AUTHORITY  Learn how governance structures define who holds authority, how decisions get made, and what keeps organizations legally compliant.  LegalCl...",
+                  "title": "Governance Structure Defined: Roles, Rules, and Authority - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/governance-structure-defined-roles-rules-and-authority/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1779753600,
+                  "ref_id": {
+                    "ref_index": 2,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GOVERNANCE FRAMEWORKS: TYPES, COMPONENTS, AND REQUIREMENTS  Learn what governance frameworks are, how they differ across corporate, IT, ESG, and AI contexts, and what legal requirements shape how org...",
+                  "title": "Governance Frameworks: Types, Components, and Requirements - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/governance-frameworks-types-components-and-requirements/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1779235200,
+                  "ref_id": {
+                    "ref_index": 3,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GOVERNANCE STRUCTURE: COMPONENTS, DUTIES, AND REQUIREMENTS  Governance structure shapes how an organization is led and held accountable, from board roles and fiduciary duties to compliance rules that...",
+                  "title": "Governance Structure: Components, Duties, and Requirements - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/governance-structure-components-duties-and-requirements/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1779840000,
+                  "ref_id": {
+                    "ref_index": 5,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GOVERNANCE STRUCTURE: WHAT IT IS, TYPES, AND KEY ROLES  Learn how governance structures distribute authority, define key roles, and shape how organizations operate across different entity types and r...",
+                  "title": "Governance Structure: What It Is, Types, and Key Roles - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/governance-structure-what-it-is-types-and-key-roles/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1773360000,
+                  "ref_id": {
+                    "ref_index": 11,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "WHAT IS CORPORATE STRUCTURE? TYPES, AUTHORITY & LAW  Understand how corporate structure works — from the board and officers down to governing documents, tax treatment, and staying compliant.  LegalCl...",
+                  "title": "What Is Corporate Structure? Types, Authority & Law - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/what-is-corporate-structure-types-authority-law/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "oasis-open.org",
+              "entries": [
+                {
+                  "attribution": "oasis-open.org",
+                  "pub_date": 1255478400,
+                  "ref_id": {
+                    "ref_index": 4,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "5.1.1.4 GOVERNANCE STAKEHOLDERS AND CONCERNS  As noted in Section 3.3.1 the participants in a service interaction include the service provider, the service consumer, and other interested or unintentio...",
+                  "title": "Service Oriented Architecture Reference Architecture",
+                  "type": "search_result",
+                  "url": "https://docs.oasis-open.org/soa-rm/soa-ra/v1.0/soa-ra-cd-02.html?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "oasis-open.org",
+                  "pub_date": 1354579200,
+                  "ref_id": {
+                    "ref_index": 6,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "3.2.2.1 AUTHORITY, RIGHTS, AND RESPONSIBILITIES  One participant with appropriate authority in the social structure may formally designate a role for a delegate or another participant, with associated...",
+                  "title": "Reference Architecture Foundation for Service Oriented Architecture Version 1.0",
+                  "type": "search_result",
+                  "url": "https://docs.oasis-open.org/soa-rm/soa-ra/v1.0/cs01/soa-ra-v1.0-cs01.html?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "oasis-open.org",
+                  "pub_date": 1309910400,
+                  "ref_id": {
+                    "ref_index": 8,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "5.1.1.4 GOVERNANCE STAKEHOLDERS AND CONCERNS  As noted in Section 3.1.1 the participants in a service interaction include the service provider, the service consumer, and other interested or unintentio...",
+                  "title": "Reference Architecture Foundation for Service Oriented Architecture Version 1.0",
+                  "type": "search_result",
+                  "url": "https://docs.oasis-open.org/soa-rm/soa-ra/v1.0/csprd02/soa-ra-v1.0-csprd02.html?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "oasis-open.org",
+                  "pub_date": 1208908800,
+                  "ref_id": {
+                    "ref_index": 9,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "3.6 ROLES IN SOCIAL STRUCTURES  One of the primary benefits of formalizing the relationships between people in terms of groups, corporations, legal entities and so on, is that it allows greater effici...",
+                  "title": "Service Oriented Architecture Reference Architecture",
+                  "type": "search_result",
+                  "url": "https://docs.oasis-open.org/soa-rm/soa-ra/v1.0/soa-ra-pr-01.html?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "corestreamgrc.com",
+              "entries": [
+                {
+                  "attribution": "corestreamgrc.com",
+                  "pub_date": 1783555200,
+                  "ref_id": {
+                    "ref_index": 7,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GOVERNANCE ROLES AND RESPONSIBILITIES  What are governance roles and responsibilities? Governance roles and responsibilities define who makes decisions, who provides oversight, who owns risk, who man...",
+                  "title": "Governance roles & responsibilities definition I CoreStream GRC",
+                  "type": "search_result",
+                  "url": "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "aha.org",
+              "entries": [
+                {
+                  "attribution": "aha.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 10,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "BOARD COMPOSITION AND SELECTION  SAMPLE GOVERNANCE AUTHORITY MATRIX  OVERVIEW  The first order of business a subsidiary board should undertake is understanding how its authority has (or will) change...",
+                  "title": "Sample Governance Authority Matrix | AHA Trustee Services",
+                  "type": "search_result",
+                  "url": "https://trustees.aha.org/sample-governance-authority-matrix?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            }
+          ],
+          "turn_exchange_id": "d987be18-ec80-4cb5-bf34-be029f79d566",
+          "working_turn_id": "d987be18-ec80-4cb5-bf34-be029f79d566"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524286.492852,
+        "weight": 1
+      },
+      "parent": "77db4c69-d055-4a33-a9bf-559872c7793b"
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://arxiv.org/abs/2607.23438",
+    "https://arxiv.org/abs/2607.23438?utm_source=chatgpt.com",
+    "https://arxiv.org/abs/2606.03518",
+    "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/?utm_source=chatgpt.com",
+    "https://www.apple.com/",
+    "https://arxiv.org/abs/2606.03518?utm_source=chatgpt.com",
+    "https://www.statefarm.com",
+    "https://github.com/openclaw/openclaw",
+    "https://docs.google.com/document/d/",
+    "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com",
+    "https://www.openai.com",
+    "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide",
+    "https://corestreamgrc.com/resources/glossary/governance-roles-responsibilities/",
+    "https://www.progressive.com"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "02_Authority in BGF",
+  "update_time": 1785524295.811747,
+  "voice": null
+}

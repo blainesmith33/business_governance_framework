@@ -1,0 +1,676 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "6a6cf0d8-4f78-83e8-8210-98e05e4f8efb",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "create_time": 1785524449.674057,
+  "current_node": "3e53f05e-e592-40db-8c49-8e6a9ed3b7eb",
+  "default_model_slug": "auto",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "31dcd23d-f401-4663-9628-c5d03cd099bf": {
+      "children": [
+        "69c9cf8d-101d-4248-a570-ae0f5ccbd7aa"
+      ],
+      "id": "31dcd23d-f401-4663-9628-c5d03cd099bf",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "07_AI for BGF"
+          ]
+        },
+        "create_time": 1785524449.247,
+        "end_turn": null,
+        "id": "31dcd23d-f401-4663-9628-c5d03cd099bf",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "e094a883-7672-4852-a3ce-096a49947625",
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "5d45b97b-e054-4e13-8624-5cccec1b288d",
+          "working_turn_id": "5d45b97b-e054-4e13-8624-5cccec1b288d"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524465.912204,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "3e53f05e-e592-40db-8c49-8e6a9ed3b7eb": {
+      "children": [],
+      "id": "3e53f05e-e592-40db-8c49-8e6a9ed3b7eb",
+      "message": {
+        "author": {
+          "metadata": {
+            "real_author": "tool:web"
+          },
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "# 07_AI — AI Subsystem  \n## Business Governance Framework (BGF)\n\nThe **AI Subsystem** defines how artificial intelligence capabilities are introduced, controlled, governed, monitored, and integrated into the Business Governance Framework.\n\nAI is treated as a **governed capability**, not simply a tool. The BGF AI subsystem establishes authority boundaries, accountability, lifecycle management, risk controls, and operational integration for all AI-enabled processes.\n\nModern AI governance increasingly focuses on moving beyond policies into operational controls: ownership, risk classification, evidence, monitoring, incident response, and lifecycle accountability. citeturn0search2turn0search4\n\n---\n\n# 07_AI Mission\n\n**To enable responsible, effective, and accountable use of artificial intelligence within the organization while preserving human authority, business integrity, security, and compliance.**\n\nThe AI subsystem ensures:\n\n- AI usage aligns with organizational objectives\n- AI decisions remain traceable\n- Human authority remains clearly defined\n- AI capabilities are deployed safely\n- AI outputs are verified before business reliance\n- AI systems remain governed throughout their lifecycle\n\n---\n\n# AI Subsystem Position Within BGF\n\n```\nBusiness Governance Framework\n│\n├── 00_Governance\n│\n├── 01_Roles\n│\n├── 02_Authority\n│\n├── 03_Policies\n│\n├── 04_Operations\n│\n├── 05_Knowledge\n│\n├── 06_Compliance\n│\n└── 07_AI\n       │\n       ├── AI Governance\n       ├── AI Roles\n       ├── AI Authority\n       ├── AI Lifecycle\n       ├── AI Risk Management\n       ├── AI Operations\n       ├── AI Verification\n       ├── AI Knowledge Management\n       └── AI Audit & Evidence\n```\n\n---\n\n# 07_AI Core Principles\n\n## 1. Human Authority Principle\n\nAI may assist, recommend, analyze, automate, and execute approved actions.\n\nAI does not replace organizational authority.\n\nEvery AI action must map to:\n\n```\nAI Action\n      ↓\nAuthorized Capability\n      ↓\nResponsible Human Owner\n      ↓\nGovernance Rule\n      ↓\nEvidence Record\n```\n\n---\n\n## 2. Transparency Principle\n\nEvery governed AI system must maintain:\n\n- Purpose definition\n- Owner identification\n- Capability boundaries\n- Data sources\n- Decision logic description\n- Risk classification\n- Change history\n\n---\n\n## 3. Least Authority Principle\n\nAI systems receive only the minimum permissions required.\n\nExample:\n\n```\nAI Agent\n\nAllowed:\n✓ Read approved documents\n✓ Summarize information\n✓ Generate reports\n\nRestricted:\n✗ Modify financial records\n✗ Approve contracts\n✗ Change governance rules\n```\n\nAgentic AI introduces new governance requirements around delegated authority, scope limitation, and accountability. citeturn0academia20\n\n---\n\n## 4. Evidence Principle\n\nAI decisions must create governance evidence.\n\nExamples:\n\n- Prompt records\n- Model version\n- Input sources\n- Output results\n- Human approvals\n- Overrides\n- Corrections\n- Audit history\n\n---\n\n# AI Governance Domains\n\n## 07.01 AI Inventory Management\n\nMaintains a registry of all AI capabilities.\n\nRegistry fields:\n\n| Field | Description |\n|-|-|\n| AI System ID | Unique identifier |\n| Name | Human-readable name |\n| Owner | Responsible person/team |\n| Purpose | Approved use case |\n| Model | AI technology used |\n| Data Access | Information permissions |\n| Risk Level | Governance classification |\n| Status | Development/Production/Retired |\n\n---\n\n# 07.02 AI Classification System\n\nEvery AI capability receives a governance classification.\n\n## Level 0 — Informational AI\n\nExamples:\n\n- Writing assistance\n- Brainstorming\n- Research support\n\nControls:\n\n- User responsibility\n- Output review\n\n---\n\n## Level 1 — Operational Assistance AI\n\nExamples:\n\n- Document processing\n- Reporting\n- Workflow assistance\n\nControls:\n\n- Approved data sources\n- Logging\n- Human validation\n\n---\n\n## Level 2 — Business Process AI\n\nExamples:\n\n- Customer workflows\n- Automated recommendations\n- Internal decision support\n\nControls:\n\n- Formal approval\n- Risk assessment\n- Monitoring\n\n---\n\n## Level 3 — Autonomous AI Agent\n\nExamples:\n\n- AI agents executing tasks\n- Automated business operations\n\nControls:\n\n- Permission boundaries\n- Human escalation paths\n- Continuous monitoring\n- Emergency shutdown procedures\n\n---\n\n# 07.03 AI Roles\n\nAI-specific roles extend the BGF Roles subsystem.\n\n## AI Governance Owner\n\nResponsible for:\n\n- AI strategy\n- Governance alignment\n- Risk acceptance\n\n---\n\n## AI System Owner\n\nResponsible for:\n\n- Individual AI system operation\n- Performance\n- Lifecycle management\n\n---\n\n## AI Reviewer\n\nResponsible for:\n\n- Output evaluation\n- Quality assurance\n- Human verification\n\n---\n\n## AI Auditor\n\nResponsible for:\n\n- Compliance review\n- Evidence validation\n- Governance testing\n\n---\n\n## AI Operator\n\nResponsible for:\n\n- Daily usage\n- Workflow execution\n- Incident reporting\n\n---\n\n# 07.04 AI Authority Model\n\nAI authority follows:\n\n```\nOrganization Authority\n        ↓\nHuman Authority\n        ↓\nDelegated AI Authority\n        ↓\nAI Execution Boundary\n```\n\nAI cannot:\n\n- Create authority\n- Expand authority\n- Modify governance rules\n- Override human ownership\n\n---\n\n# 07.05 AI Lifecycle Management\n\nAll AI systems follow:\n\n```\nProposal\n   ↓\nAssessment\n   ↓\nApproval\n   ↓\nDevelopment\n   ↓\nTesting\n   ↓\nDeployment\n   ↓\nMonitoring\n   ↓\nReview\n   ↓\nRetirement\n```\n\n---\n\n# 07.06 AI Risk Management\n\nRisk categories:\n\n## Operational Risk\n\n- Incorrect outputs\n- Workflow failures\n- Automation errors\n\n## Security Risk\n\n- Data exposure\n- Unauthorized access\n- Model compromise\n\n## Compliance Risk\n\n- Regulatory violations\n- Missing documentation\n- Audit failures\n\n## Reputation Risk\n\n- Public errors\n- Customer harm\n- Loss of trust\n\nAI governance frameworks increasingly incorporate risk assessment, security management, incident response, and external review processes. citeturn0search0\n\n---\n\n# 07.07 AI Verification Framework\n\nAI outputs require verification proportional to risk.\n\n```\nLow Risk\n    ↓\nUser Review\n\nMedium Risk\n    ↓\nExpert Review\n\nHigh Risk\n    ↓\nFormal Approval\n```\n\nVerification records:\n\n- Expected result\n- AI output\n- Human assessment\n- Correction\n- Final decision\n\n---\n\n# 07.08 AI Knowledge Integration\n\nAI depends on governed knowledge.\n\nKnowledge sources require:\n\n- Ownership\n- Version control\n- Accuracy validation\n- Access permissions\n\nRelationship:\n\n```\nKnowledge System\n        ↓\nAI Retrieval\n        ↓\nAI Processing\n        ↓\nVerified Output\n        ↓\nBusiness Action\n```\n\n---\n\n# 07.09 AI Compliance Mapping\n\nAI governance aligns with external frameworks where applicable:\n\n- NIST AI Risk Management Framework\n- ISO/IEC 42001 AI Management Systems\n- EU AI Act requirements\n- Industry-specific regulations\n\nciteturn0search4turn0search7\n\n---\n\n# 07.10 AI Audit & Evidence System\n\nThe AI subsystem maintains:\n\n## Governance Records\n\n- Approvals\n- Reviews\n- Risk assessments\n\n## Technical Records\n\n- Model versions\n- Configuration\n- Data sources\n\n## Operational Records\n\n- Usage logs\n- Incidents\n- Corrections\n\n## Decision Records\n\n- Human approvals\n- Overrides\n- Escalations\n\n---\n\n# AI Subsystem Interfaces\n\n## Connects With:\n\n### 00_Governance\n\nDefines:\n\n- AI governance authority\n- Strategic alignment\n\n---\n\n### 01_Roles\n\nDefines:\n\n- Human accountability\n- AI responsibilities\n\n---\n\n### 02_Authority\n\nDefines:\n\n- Permissions\n- Delegation boundaries\n\n---\n\n### 03_Policies\n\nDefines:\n\n- AI usage rules\n- Restrictions\n\n---\n\n### 04_Operations\n\nDefines:\n\n- AI workflows\n- Execution procedures\n\n---\n\n### 05_Knowledge\n\nDefines:\n\n- AI information sources\n\n---\n\n### 06_Compliance\n\nDefines:\n\n- Regulatory requirements\n- Audit obligations\n\n---\n\n# Future BGF AI Expansion Modules\n\nPotential future subsystems:\n\n```\n07_AI\n│\n├── 07.01_AI Governance\n├── 07.02_AI Agents\n├── 07.03_AI Security\n├── 07.04_AI Training\n├── 07.05_AI Evaluation\n├── 07.06_AI Automation\n├── 07.07_AI Ethics\n├── 07.08_AI Marketplace\n└── 07.09_AI Research\n```\n\n---\n\n## BGF Definition\n\n**AI is not an employee, owner, or authority source. AI is a governed capability operating under explicit human-defined boundaries, permissions, verification requirements, and accountability structures.**\n\nThis subsystem establishes the foundation for safely integrating AI into the Business Governance Framework."
+          ]
+        },
+        "create_time": 1785524451.490994,
+        "end_turn": true,
+        "id": "3e53f05e-e592-40db-8c49-8e6a9ed3b7eb",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "fwp5a3",
+              "preview_language": null,
+              "previewable": false
+            },
+            "1": {
+              "edited": false,
+              "id": "so3w16",
+              "preview_language": null,
+              "previewable": false
+            },
+            "2": {
+              "edited": false,
+              "id": "xsiaji",
+              "preview_language": null,
+              "previewable": false
+            },
+            "3": {
+              "edited": false,
+              "id": "tprzpx",
+              "preview_language": null,
+              "previewable": false
+            },
+            "4": {
+              "edited": false,
+              "id": "0ryx2k",
+              "preview_language": null,
+              "previewable": false
+            },
+            "5": {
+              "edited": false,
+              "id": "ase03g",
+              "preview_language": null,
+              "previewable": false
+            },
+            "6": {
+              "edited": false,
+              "id": "6bmpgo",
+              "preview_language": null,
+              "previewable": false
+            },
+            "7": {
+              "edited": false,
+              "id": "twxijz",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [
+            {
+              "alt": "([AI Security & Safety Directory](https://aisecurityandsafety.org/en/glossary/ai-governance-framework/?utm_source=chatgpt.com))",
+              "end_idx": 700,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "AI Security & Safety Directory",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1774569600,
+                  "refs": [
+                    {
+                      "ref_index": 2,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 4,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "AI Governance Institute",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "What is AI Governance | AI Governance Institute",
+                      "url": "https://aigovernance.com/what-is-ai-governance?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "AI Governance Framework — AI Governance Definition & Guide | AI Safety Directory",
+                  "url": "https://aisecurityandsafety.org/en/glossary/ai-governance-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search2turn0search4",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://aigovernance.com/what-is-ai-governance",
+                "https://aigovernance.com/what-is-ai-governance?utm_source=chatgpt.com",
+                "https://aisecurityandsafety.org/en/glossary/ai-governance-framework/",
+                "https://aisecurityandsafety.org/en/glossary/ai-governance-framework/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 668,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([arXiv](https://arxiv.org/abs/2606.03518?utm_source=chatgpt.com))",
+              "end_idx": 2684,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "arXiv",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1780400379,
+                  "refs": [
+                    {
+                      "ref_index": 20,
+                      "ref_type": "academia",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [],
+                  "title": "Overlaying Governance: A Compositional Authorization Framework for Delegation and Scope in Agentic AI",
+                  "url": "https://arxiv.org/abs/2606.03518?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0academia20",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://arxiv.org/abs/2606.03518",
+                "https://arxiv.org/abs/2606.03518?utm_source=chatgpt.com"
+              ],
+              "start_idx": 2662,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([OpenAI](https://openai.com/index/openai-frontier-governance-framework/?utm_source=chatgpt.com))",
+              "end_idx": 5788,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "OpenAI",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1779926400,
+                  "refs": [
+                    {
+                      "ref_index": 0,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [],
+                  "title": "OpenAI’s Frontier Governance Framework | OpenAI",
+                  "url": "https://openai.com/index/openai-frontier-governance-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search0",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://openai.com/index/openai-frontier-governance-framework/",
+                "https://openai.com/index/openai-frontier-governance-framework/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 5769,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([AI Governance Institute](https://aigovernance.com/what-is-ai-governance?utm_source=chatgpt.com))",
+              "end_idx": 6671,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "AI Governance Institute",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 4,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 7,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "Everyday on AI",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "7 AI Governance Frameworks You Should Know in 2026 (NIST, ISO 42001, EU AI Act & More) — Everyday on AI",
+                      "url": "https://everydayonai.com/ai-governance-frameworks-2026?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "What is AI Governance | AI Governance Institute",
+                  "url": "https://aigovernance.com/what-is-ai-governance?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search4turn0search7",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://aigovernance.com/what-is-ai-governance",
+                "https://aigovernance.com/what-is-ai-governance?utm_source=chatgpt.com",
+                "https://everydayonai.com/ai-governance-frameworks-2026",
+                "https://everydayonai.com/ai-governance-frameworks-2026?utm_source=chatgpt.com"
+              ],
+              "start_idx": 6639,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 8190,
+              "has_images": false,
+              "matched_text": " ",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "sources": [
+                {
+                  "attribution": "AI Security & Safety Directory",
+                  "title": "AI Governance Framework — AI Governance Definition & Guide | AI Safety Directory",
+                  "url": "https://aisecurityandsafety.org/en/glossary/ai-governance-framework/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "arXiv",
+                  "title": "Overlaying Governance: A Compositional Authorization Framework for Delegation and Scope in Agentic AI",
+                  "url": "https://arxiv.org/abs/2606.03518?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "OpenAI",
+                  "title": "OpenAI’s Frontier Governance Framework | OpenAI",
+                  "url": "https://openai.com/index/openai-frontier-governance-framework/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "AI Governance Institute",
+                  "title": "What is AI Governance | AI Governance Institute",
+                  "url": "https://aigovernance.com/what-is-ai-governance?utm_source=chatgpt.com"
+                }
+              ],
+              "start_idx": 8190,
+              "type": "sources_footnote"
+            }
+          ],
+          "conversation_context_citation_metadata": [
+            {
+              "citation": {
+                "alt": null,
+                "attribution": "Past chat",
+                "citation_uuid": "db0a5f9f-6c10-451d-8f66-cb0188616c1e",
+                "conversation_context_type": "past_conversation",
+                "conversation_title": "Knowledge Migration Plan",
+                "end_idx": -1,
+                "index": 9,
+                "matched_text": "",
+                "prompt_text": null,
+                "pub_date": 1785358632.985893,
+                "reason": null,
+                "refs": [],
+                "snippet": "Lets go ahead and create the subsystems for each project, so that I can make new chats for those subsystems",
+                "start_idx": -1,
+                "title": "Knowledge Migration Plan",
+                "type": "conversation_context_citation",
+                "url": "/c/6a6a68fc-a6b8-83ea-a0fb-ce862c60f0ca"
+              },
+              "citation_uuid": "db0a5f9f-6c10-451d-8f66-cb0188616c1e",
+              "deleted": false,
+              "feedback": null
+            }
+          ],
+          "conversation_context_citation_metadata_status": "seeded",
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "is_complete": true,
+          "message_type": "next",
+          "model_adjustments": [
+            "auto:smaller_model:reached_message_cap"
+          ],
+          "model_slug": "gpt-5-5-mini",
+          "model_switcher_deny": [],
+          "parent_id": "5a3537f1-e370-428a-9148-b9527c8ee9bd",
+          "request_id": "e094a883-7672-4852-a3ce-096a49947625",
+          "resolved_model_slug": "gpt-5-5-mini",
+          "safe_urls": [
+            "https://aigovernance.com/what-is-ai-governance",
+            "https://aigovernance.com/what-is-ai-governance?utm_source=chatgpt.com",
+            "https://aisecurityandsafety.org/en/glossary/ai-governance-framework/",
+            "https://aisecurityandsafety.org/en/glossary/ai-governance-framework/?utm_source=chatgpt.com",
+            "https://arxiv.org/abs/2606.03518",
+            "https://arxiv.org/abs/2606.03518?utm_source=chatgpt.com",
+            "https://everydayonai.com/ai-governance-frameworks-2026",
+            "https://everydayonai.com/ai-governance-frameworks-2026?utm_source=chatgpt.com",
+            "https://openai.com/index/openai-frontier-governance-framework/",
+            "https://openai.com/index/openai-frontier-governance-framework/?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "domain": "eccouncil.org",
+              "entries": [
+                {
+                  "attribution": "eccouncil.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 1,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "A D G  Adopt·Defend·Govern  Access the Framework →  ADG V1.0 · Released May 2026  Open Framework · Practitioner-led · Vendor-neutral  THE GOVERNANCE FRAMEWORK EVERY AI system must meet.  ADG is a livi...",
+                  "title": "Enterprise AI Governance Framework | ADG | EC-Council",
+                  "type": "search_result",
+                  "url": "https://www.eccouncil.org/adgframework/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "eveaicore.com",
+              "entries": [
+                {
+                  "attribution": "eveaicore.com",
+                  "pub_date": 1784419200,
+                  "ref_id": {
+                    "ref_index": 3,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Framework  AI GOVERNANCE & COMPLIANCE FRAMEWORK  July 19, 2026 | 12 min read | EVE AI Core  Image: AI governance and compliance framework — the three layers of program governance, runtime enforcement...",
+                  "title": "AI Governance & Compliance Framework: How to Build One That Passes Audit | EVE Core",
+                  "type": "search_result",
+                  "url": "https://eveaicore.com/blog/ai-governance-compliance-framework?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "wetheflywheel.com",
+              "entries": [
+                {
+                  "attribution": "wetheflywheel.com",
+                  "pub_date": 1776902400,
+                  "ref_id": {
+                    "ref_index": 5,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "11 min read  April 23, 2026 · Updated June 5, 2026  AI GOVERNANCE FRAMEWORK: A 4-PILLAR MODEL FOR THE AGENTIC ERA  Executive framework for governing agentic AI in production. Four pillars (scope, esc...",
+                  "title": "AI Governance Framework: A 4-Pillar Model for the Agentic Era",
+                  "type": "search_result",
+                  "url": "https://wetheflywheel.com/en/guides/ai-governance-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "cichocki.com",
+              "entries": [
+                {
+                  "attribution": "cichocki.com",
+                  "pub_date": 1778025600,
+                  "ref_id": {
+                    "ref_index": 6,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "New AI Governance Framework 2026 now available. View Resource →  Home / Resources / AI Governance Framework Free Resource • 2026 Edition  AI GOVERNANCE FRAMEWORK  A practical, board-ready governance m...",
+                  "title": "AI Governance Framework 2026 | Cichocki",
+                  "type": "search_result",
+                  "url": "https://www.cichocki.com/resources/ai-governance-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "everydayonai.com",
+              "entries": [
+                {
+                  "attribution": "everydayonai.com",
+                  "pub_date": 1781654400,
+                  "ref_id": {
+                    "ref_index": 7,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "7 AI GOVERNANCE FRAMEWORKS YOU SHOULD KNOW IN 2026 (NIST, ISO 42001, EU AI ACT & MORE)  Image: 7 AI Governance Frameworks 2026 – NIST AI RMF, ISO 42001, EU AI Act Comparison  Dispa - The AI Buff  Aut...",
+                  "title": "7 AI Governance Frameworks You Should Know in 2026 (NIST, ISO 42001, EU AI Act & More) — Everyday on AI",
+                  "type": "search_result",
+                  "url": "https://everydayonai.com/ai-governance-frameworks-2026?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "strac.io",
+              "entries": [
+                {
+                  "attribution": "strac.io",
+                  "pub_date": 1781481600,
+                  "ref_id": {
+                    "ref_index": 8,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "June 15, 2026  Image: Clock Icon  13  min read  AI GOVERNANCE FRAMEWORK: THE COMPLETE 2026 GUIDE (NIST AI RMF, EU AI ACT, ISO 42001)  What an AI governance framework actually is, the major standards...",
+                  "title": "AI Governance Framework: The Complete 2026 Guide (NIST AI RMF, EU AI Act, ISO 42001)",
+                  "type": "search_result",
+                  "url": "https://www.strac.io/blog/ai-governance-framework?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "ctaio.dev",
+              "entries": [
+                {
+                  "attribution": "ctaio.dev",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 9,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "AI Governance Guide  AI GOVERNANCE FRAMEWORK  The 2026 Enterprise Guide  Responsible AI is the principle. Governance is how you actually make it stick. This guide walks through the frameworks that ma...",
+                  "title": "AI Governance Framework: The 2026 Enterprise Guide | CTAIO",
+                  "type": "search_result",
+                  "url": "https://ctaio.dev/en/ai-governance/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "compelstandard.org",
+              "entries": [
+                {
+                  "attribution": "compelstandard.org",
+                  "pub_date": 1775952000,
+                  "ref_id": {
+                    "ref_index": 10,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "COMPEL Framework v2.5 — Released April 2026  NIST AI RMF Aligned ISO 42001 Aligned EU AI Act Aligned IEEE 7000 Aligned  THE STRATEGIC FRAMEWORK FOR AI TRANSFORMATION AND GOVERNANCE  COMPEL enables or...",
+                  "title": "The Strategic Framework for AI Transformation and Governance — Body of Knowledge | COMPEL Framework",
+                  "type": "search_result",
+                  "url": "https://www.compelstandard.org/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "aisecurityandsafety.org",
+              "entries": [
+                {
+                  "attribution": "aisecurityandsafety.org",
+                  "pub_date": 1774656000,
+                  "ref_id": {
+                    "ref_index": 11,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "AI GOVERNANCE FRAMEWORKS COMPARED: OECD, EU, US, CHINA & MORE (2026)  The global landscape of AI governance is fragmenting into distinct regional approaches, each reflecting different values, priorit...",
+                  "title": "AI Governance Frameworks Compared: OECD, EU, US, China & More (2026) | AI Safety Directory",
+                  "type": "search_result",
+                  "url": "https://aisecurityandsafety.org/en/guides/ai-governance-frameworks-compared/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            }
+          ],
+          "turn_exchange_id": "5d45b97b-e054-4e13-8624-5cccec1b288d",
+          "working_turn_id": "5d45b97b-e054-4e13-8624-5cccec1b288d"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524465.847528,
+        "weight": 1
+      },
+      "parent": "69c9cf8d-101d-4248-a570-ae0f5ccbd7aa"
+    },
+    "69c9cf8d-101d-4248-a570-ae0f5ccbd7aa": {
+      "children": [
+        "3e53f05e-e592-40db-8c49-8e6a9ed3b7eb"
+      ],
+      "id": "69c9cf8d-101d-4248-a570-ae0f5ccbd7aa",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1785524450.401243,
+        "end_turn": null,
+        "id": "69c9cf8d-101d-4248-a570-ae0f5ccbd7aa",
+        "metadata": {
+          "can_save": false,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "auto",
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "message_type": "next",
+          "model_adjustments": [
+            "auto:smaller_model:reached_message_cap"
+          ],
+          "model_slug": "gpt-5-5-mini",
+          "model_switcher_deny": [],
+          "parent_id": "198ddb03-66dc-49b4-b8c8-d3d4423ab1e4",
+          "request_id": "e094a883-7672-4852-a3ce-096a49947625",
+          "resolved_model_slug": "gpt-5-5-mini",
+          "turn_exchange_id": "5d45b97b-e054-4e13-8624-5cccec1b288d",
+          "working_turn_id": "5d45b97b-e054-4e13-8624-5cccec1b288d"
+        },
+        "recipient": "web",
+        "status": "finished_successfully",
+        "update_time": 1785524450.401243,
+        "weight": 1
+      },
+      "parent": "31dcd23d-f401-4663-9628-c5d03cd099bf"
+    },
+    "client-created-root": {
+      "children": [
+        "31dcd23d-f401-4663-9628-c5d03cd099bf"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://aigovernance.com/what-is-ai-governance?utm_source=chatgpt.com",
+    "https://github.com/openclaw/openclaw",
+    "https://aisecurityandsafety.org/en/glossary/ai-governance-framework/?utm_source=chatgpt.com",
+    "https://arxiv.org/abs/2606.03518",
+    "https://www.openai.com",
+    "https://everydayonai.com/ai-governance-frameworks-2026",
+    "https://arxiv.org/abs/2606.03518?utm_source=chatgpt.com",
+    "https://everydayonai.com/ai-governance-frameworks-2026?utm_source=chatgpt.com",
+    "https://openai.com/index/openai-frontier-governance-framework/?utm_source=chatgpt.com",
+    "https://docs.google.com/document/d/",
+    "https://aisecurityandsafety.org/en/glossary/ai-governance-framework/",
+    "https://aigovernance.com/what-is-ai-governance",
+    "https://www.statefarm.com",
+    "https://openai.com/index/openai-frontier-governance-framework/",
+    "https://www.progressive.com"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "AI Subsystem in BGF",
+  "update_time": 1785524465.974633,
+  "voice": null
+}

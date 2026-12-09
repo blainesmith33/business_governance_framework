@@ -1,0 +1,545 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "6a6cf0b6-73cc-83e8-a23e-51764876a8e6",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "create_time": 1785524411.879922,
+  "current_node": "d7f2c512-e94e-452e-913b-98a7b6e7a1a2",
+  "default_model_slug": "auto",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "8d9616ea-9522-4aad-8977-d723d57e4985": {
+      "children": [
+        "ddbc785a-b22a-4d7d-9340-003d03c732be"
+      ],
+      "id": "8d9616ea-9522-4aad-8977-d723d57e4985",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "06_Compliance"
+          ]
+        },
+        "create_time": 1785524411.384,
+        "end_turn": null,
+        "id": "8d9616ea-9522-4aad-8977-d723d57e4985",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "78d8bb63-7164-4b8c-bb7e-8c891fe371e7",
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "b942154f-0fa5-410b-8bd9-094bf0b7dfd2",
+          "working_turn_id": "b942154f-0fa5-410b-8bd9-094bf0b7dfd2"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524424.8414,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "client-created-root": {
+      "children": [
+        "8d9616ea-9522-4aad-8977-d723d57e4985"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    },
+    "d7f2c512-e94e-452e-913b-98a7b6e7a1a2": {
+      "children": [],
+      "id": "d7f2c512-e94e-452e-913b-98a7b6e7a1a2",
+      "message": {
+        "author": {
+          "metadata": {
+            "real_author": "tool:web"
+          },
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "# 06_Compliance — Business Governance Framework (BGF)\n\nThis chat is designated for the **Compliance Subsystem** of the **Business Governance Framework (BGF)**.\n\nThe Compliance subsystem defines how the organization ensures that its activities, decisions, systems, and outputs remain aligned with:\n\n- Laws and regulations\n- Contracts and obligations\n- Internal policies\n- Governance rules\n- Industry standards\n- Ethical requirements\n- Security and privacy expectations\n\nCompliance is the **conformance layer** of BGF: it converts governance intent into measurable requirements, controls, evidence, and continuous verification. Modern governance approaches typically connect compliance with governance and risk management rather than treating it as a separate checklist function. citeturn0search1turn0search6\n\n---\n\n# BGF Compliance Subsystem Purpose\n\n## Mission Statement\n\n> Ensure that all business activities operate within defined legal, ethical, operational, and governance boundaries through documented controls, evidence collection, monitoring, and corrective action.\n\n---\n\n# Compliance Subsystem Position in BGF\n\n```\nBusiness Governance Framework\n│\n├── 00_Governance Structure\n│\n├── 01_Roles\n│\n├── 02_Authority\n│\n├── 03_Policies\n│\n├── 04_Operations\n│\n├── 05_Knowledge\n│\n└── 06_Compliance\n      │\n      ├── Requirements\n      ├── Controls\n      ├── Evidence\n      ├── Monitoring\n      ├── Audits\n      ├── Exceptions\n      └── Remediation\n```\n\n---\n\n# Compliance Subsystem Core Functions\n\n## 1. Compliance Requirements Registry\n\nMaintains the authoritative list of obligations.\n\nExamples:\n\n- Legal requirements\n- Regulatory requirements\n- Contractual obligations\n- Customer commitments\n- Internal governance rules\n- Security requirements\n- Data handling requirements\n\nEach requirement should contain:\n\n| Field | Purpose |\n|-|-|\n| Requirement ID | Unique identifier |\n| Source | Law, policy, contract, standard |\n| Description | What must be satisfied |\n| Owner | Responsible role |\n| Scope | Systems/processes affected |\n| Priority | Criticality |\n| Review cycle | Revalidation schedule |\n\n---\n\n# 2. Compliance Control Framework\n\nControls define **how compliance is achieved**.\n\nExample:\n\nRequirement:\n\n> Customer data must be protected.\n\nControls:\n\n- Access control policy\n- Encryption standards\n- Data retention rules\n- Audit logging\n- Employee training\n\nA mature compliance model maps:\n\n```\nRequirement\n      ↓\nControl\n      ↓\nProcess\n      ↓\nEvidence\n      ↓\nVerification\n      ↓\nCompliance Status\n```\n\n---\n\n# 3. Evidence Management\n\nCompliance requires proof.\n\nEvidence types:\n\n### Documentation Evidence\n\n- Policies\n- Procedures\n- Agreements\n- Training records\n\n### Technical Evidence\n\n- Logs\n- System reports\n- Configuration records\n- Access reviews\n\n### Operational Evidence\n\n- Approval records\n- Reviews\n- Meeting records\n- Change history\n\nEvidence becomes part of the BGF knowledge system.\n\n---\n\n# 4. Compliance Monitoring\n\nThe subsystem continuously evaluates:\n\n```\nAre requirements known?\n        ↓\nAre controls implemented?\n        ↓\nAre controls operating?\n        ↓\nIs evidence available?\n        ↓\nAre gaps detected?\n        ↓\nAre corrections completed?\n```\n\n---\n\n# 5. Compliance Assessment\n\nAssessments determine current state.\n\nPossible states:\n\n| Status | Meaning |\n|-|-|\n| Compliant | Requirement satisfied |\n| Partial | Some controls exist |\n| Non-Compliant | Requirement failure |\n| Unknown | Insufficient evidence |\n| Not Applicable | Outside scope |\n\n---\n\n# 6. Exception Management\n\nReal systems require controlled exceptions.\n\nException lifecycle:\n\n```\nRequest\n  ↓\nRisk Review\n  ↓\nApproval\n  ↓\nExpiration Date Assigned\n  ↓\nMonitoring\n  ↓\nResolution\n```\n\nExceptions must never become undocumented permanent deviations.\n\n---\n\n# 7. Audit Management\n\nThe Compliance subsystem supports:\n\n- Internal audits\n- External audits\n- Customer reviews\n- Regulatory examinations\n\nAudit workflow:\n\n```\nAudit Request\n      ↓\nScope Definition\n      ↓\nEvidence Collection\n      ↓\nTesting\n      ↓\nFindings\n      ↓\nCorrective Action\n      ↓\nClosure\n```\n\n---\n\n# 8. Compliance Automation\n\nFuture BGF automation capabilities:\n\n## Automated Checks\n\nExamples:\n\n- Policy version checks\n- Access review reminders\n- Evidence expiration alerts\n- Configuration validation\n\n## Compliance Rules Engine\n\nExample:\n\n```\nIF\n  Data contains customer information\n\nAND\n\n  Storage location is external\n\nTHEN\n\n  Require encryption verification\n  Require approved vendor review\n  Require retention policy mapping\n```\n\n---\n\n# Compliance Relationship Model\n\n## Governance\n\nDefines:\n\n> What should happen?\n\n## Authority\n\nDefines:\n\n> Who can decide?\n\n## Policies\n\nDefine:\n\n> What rules apply?\n\n## Operations\n\nDefine:\n\n> How work happens?\n\n## Compliance\n\nDefines:\n\n> Are we following the rules and can we prove it?\n\n## Knowledge\n\nDefines:\n\n> What do we know and how do we maintain that knowledge?\n\n---\n\n# Compliance Data Model (Draft)\n\n```\nCompliance_Object\n\nID\nName\nType\nSource\nOwner\nRequirement\nControl_Mappings\nEvidence\nStatus\nRisk_Level\nReview_Date\nHistory\n```\n\n---\n\n# Compliance Artifact Types\n\nThe subsystem will manage:\n\n```\n/compliance\n\n├── requirements/\n│\n├── controls/\n│\n├── assessments/\n│\n├── audits/\n│\n├── evidence/\n│\n├── exceptions/\n│\n├── remediation/\n│\n└── reports/\n```\n\n---\n\n# Integration With Other BGF Subsystems\n\n## 00_Governance\n\nReceives:\n\n- Governance principles\n- Oversight requirements\n\nProvides:\n\n- Compliance reporting\n\n---\n\n## 01_Roles\n\nDefines:\n\n- Compliance owners\n- Reviewers\n- Approvers\n- Auditors\n\n---\n\n## 02_Authority\n\nDefines:\n\n- Who can approve exceptions\n- Who can accept risk\n- Who can modify controls\n\n---\n\n## 03_Policies\n\nConsumes:\n\n- Policy requirements\n\nProduces:\n\n- Compliance validation\n\n---\n\n## 04_Operations\n\nMonitors:\n\n- Operational execution\n- Process adherence\n\n---\n\n## 05_Knowledge\n\nStores:\n\n- Compliance knowledge\n- Evidence\n- Historical decisions\n\n---\n\n# Initial BGF Compliance Principles\n\n## Principle 1 — Compliance Must Be Traceable\n\nEvery obligation must trace:\n\n```\nSource → Requirement → Control → Evidence → Verification\n```\n\n---\n\n## Principle 2 — Compliance Must Be Measurable\n\nAvoid:\n\n> \"We believe we comply.\"\n\nRequire:\n\n> \"Here is the control, evidence, owner, and verification result.\"\n\n---\n\n## Principle 3 — Compliance Is Continuous\n\nCompliance is not an annual event.\n\nIt is an operating capability.\n\n---\n\n## Principle 4 — Compliance Supports Governance\n\nCompliance exists to enable trustworthy decisions, not create administrative overhead.\n\n---\n\n## Principle 5 — Evidence Is a First-Class Asset\n\nIf compliance cannot be demonstrated, it cannot be reliably governed.\n\n---\n\nThis establishes **06_Compliance** as the BGF compliance architecture baseline. It aligns with common Governance-Risk-Compliance (GRC) thinking, where governance, risk, controls, evidence, and reporting operate as an integrated system. citeturn0search1\n\nNext natural subsystem after this would be **07_Risk** if BGF follows a full Governance → Authority → Policy → Operations → Knowledge → Compliance → Risk lifecycle, or **07_Integration** if the goal is connecting the subsystems into a working framework."
+          ]
+        },
+        "create_time": 1785524413.304806,
+        "end_turn": true,
+        "id": "d7f2c512-e94e-452e-913b-98a7b6e7a1a2",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "nyb7i0",
+              "preview_language": null,
+              "previewable": false
+            },
+            "1": {
+              "edited": false,
+              "id": "rzr3of",
+              "preview_language": null,
+              "previewable": false
+            },
+            "2": {
+              "edited": false,
+              "id": "4bebh7",
+              "preview_language": null,
+              "previewable": false
+            },
+            "3": {
+              "edited": false,
+              "id": "aclqv0",
+              "preview_language": null,
+              "previewable": false
+            },
+            "4": {
+              "edited": false,
+              "id": "alb6ub",
+              "preview_language": null,
+              "previewable": false
+            },
+            "5": {
+              "edited": false,
+              "id": "0tfxpd",
+              "preview_language": null,
+              "previewable": false
+            },
+            "6": {
+              "edited": false,
+              "id": "ve6xwq",
+              "preview_language": null,
+              "previewable": false
+            },
+            "7": {
+              "edited": false,
+              "id": "yuvhcl",
+              "preview_language": null,
+              "previewable": false
+            },
+            "8": {
+              "edited": false,
+              "id": "cm13qf",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [
+            {
+              "alt": "([riskwatch.com](https://www.riskwatch.com/grc-framework/?utm_source=chatgpt.com))",
+              "end_idx": 810,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "riskwatch.com",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 1,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 6,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "securends.com",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "Compliance Governance Framework for Risk & Control",
+                      "url": "https://www.securends.com/blog/compliance-governance-framework/?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "GRC Framework: Governance, Risk and Compliance | RiskWatch",
+                  "url": "https://www.riskwatch.com/grc-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search1turn0search6",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.riskwatch.com/grc-framework/",
+                "https://www.riskwatch.com/grc-framework/?utm_source=chatgpt.com",
+                "https://www.securends.com/blog/compliance-governance-framework/",
+                "https://www.securends.com/blog/compliance-governance-framework/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 778,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([riskwatch.com](https://www.riskwatch.com/grc-framework/?utm_source=chatgpt.com))",
+              "end_idx": 6877,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "riskwatch.com",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 1,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [],
+                  "title": "GRC Framework: Governance, Risk and Compliance | RiskWatch",
+                  "url": "https://www.riskwatch.com/grc-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search1",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.riskwatch.com/grc-framework/",
+                "https://www.riskwatch.com/grc-framework/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 6858,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 7132,
+              "has_images": false,
+              "matched_text": " ",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "sources": [
+                {
+                  "attribution": "riskwatch.com",
+                  "title": "GRC Framework: Governance, Risk and Compliance | RiskWatch",
+                  "url": "https://www.riskwatch.com/grc-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "start_idx": 7132,
+              "type": "sources_footnote"
+            }
+          ],
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "is_complete": true,
+          "message_type": "next",
+          "model_adjustments": [
+            "auto:smaller_model:reached_message_cap"
+          ],
+          "model_slug": "gpt-5-5-mini",
+          "model_switcher_deny": [],
+          "parent_id": "2acc5697-687d-4321-976c-2259170ba64c",
+          "request_id": "78d8bb63-7164-4b8c-bb7e-8c891fe371e7",
+          "resolved_model_slug": "gpt-5-5-mini",
+          "safe_urls": [
+            "https://www.riskwatch.com/grc-framework/",
+            "https://www.riskwatch.com/grc-framework/?utm_source=chatgpt.com",
+            "https://www.securends.com/blog/compliance-governance-framework/",
+            "https://www.securends.com/blog/compliance-governance-framework/?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "domain": "techtarget.com",
+              "entries": [
+                {
+                  "attribution": "techtarget.com",
+                  "pub_date": 1748390400,
+                  "ref_id": {
+                    "ref_index": 0,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Definition  WHAT IS A COMPLIANCE FRAMEWORK?  *   * Image: Ben Cole  By  * Ben Cole, Executive Editor  Published: May 28, 2025  A compliance framework is a structured set of guidelines that details an...",
+                  "title": "What is a compliance framework? | Definition from TechTarget",
+                  "type": "search_result",
+                  "url": "https://www.techtarget.com/searchcio/definition/compliance-framework?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "legalclarity.org",
+              "entries": [
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1781654400,
+                  "ref_id": {
+                    "ref_index": 2,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GRC FRAMEWORK: WHAT IT IS AND HOW TO IMPLEMENT IT  Learn what GRC really means, how to choose a framework like NIST or ISO 31000, and practical steps to build a governance, risk, and compliance progr...",
+                  "title": "GRC Framework: What It Is and How to Implement It - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/grc-framework-what-it-is-and-how-to-implement-it/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1781481600,
+                  "ref_id": {
+                    "ref_index": 3,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "ENTERPRISE GRC: GOVERNANCE, RISK, AND COMPLIANCE EXPLAINED  Learn how governance, risk, and compliance work together in enterprise GRC programs, from building a risk register to avoiding common imple...",
+                  "title": "Enterprise GRC: Governance, Risk, and Compliance Explained - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/enterprise-grc-governance-risk-and-compliance-explained/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1775520000,
+                  "ref_id": {
+                    "ref_index": 5,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "CORPORATE GOVERNANCE FRAMEWORK: STRUCTURE AND DUTIES  Understand how corporate governance frameworks operate, from board duties and Sarbanes-Oxley compliance to shareholder rights and executive pay o...",
+                  "title": "Corporate Governance Framework: Structure and Duties - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/corporate-governance-framework-definition-and-components/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1779753600,
+                  "ref_id": {
+                    "ref_index": 7,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GOVERNANCE FRAMEWORKS: TYPES, COMPONENTS, AND REQUIREMENTS  Learn what governance frameworks are, how they differ across corporate, IT, ESG, and AI contexts, and what legal requirements shape how org...",
+                  "title": "Governance Frameworks: Types, Components, and Requirements - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/governance-frameworks-types-components-and-requirements/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "legalclarity.org",
+                  "pub_date": 1783555200,
+                  "ref_id": {
+                    "ref_index": 11,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "REGULATORY COMPLIANCE MANAGEMENT FRAMEWORK: KEY COMPONENTS  Learn how a compliance management framework works, from risk assessment and the three lines model to ISO 37301 standards and RegTech tools....",
+                  "title": "Regulatory Compliance Management Framework: Key Components - LegalClarity",
+                  "type": "search_result",
+                  "url": "https://legalclarity.org/regulatory-compliance-management-framework-key-components/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "safetyculture.com",
+              "entries": [
+                {
+                  "attribution": "safetyculture.com",
+                  "pub_date": 1777334400,
+                  "ref_id": {
+                    "ref_index": 4,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "GOVERNANCE FRAMEWORK: A COMPLETE GUIDE FOR EFFECTIVE IMPLEMENTATION  Discover everything you need to know about governance frameworks, including key principles, types, and implementation steps to dri...",
+                  "title": "Governance Framework: An Essential Guide | SafetyCulture",
+                  "type": "search_result",
+                  "url": "https://safetyculture.com/topics/governance-risk-and-compliance/governance-framework?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "securends.com",
+              "entries": [
+                {
+                  "attribution": "securends.com",
+                  "pub_date": 1778112000,
+                  "ref_id": {
+                    "ref_index": 6,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "COMPLIANCE GOVERNANCE FRAMEWORK: STRUCTURE, BENEFITS & BEST PRACTICES  Blog Articles  COMPLIANCE GOVERNANCE FRAMEWORK: STRUCTURE, BENEFITS & BEST PRACTICES  May 7, 2026  0 Comment  Image: Compliance...",
+                  "title": "Compliance Governance Framework for Risk & Control",
+                  "type": "search_result",
+                  "url": "https://www.securends.com/blog/compliance-governance-framework/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "securends.com",
+                  "pub_date": 1778112000,
+                  "ref_id": {
+                    "ref_index": 9,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "ENTERPRISE GRC FRAMEWORK & ARCHITECTURE: COMPLETE GUIDE  May 7, 2026  0 Comment  Image: Enterprise GRC Framework  INTRODUCTION  As enterprise environments become more distributed, compliance-driven,...",
+                  "title": "Enterprise GRC Framework for Risk & Compliance",
+                  "type": "search_result",
+                  "url": "https://www.securends.com/blog/enterprise-grc-framework/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "grc-mc.com",
+              "entries": [
+                {
+                  "attribution": "grc-mc.com",
+                  "pub_date": 1784678400,
+                  "ref_id": {
+                    "ref_index": 8,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "HOW TO BUILD A CORPORATE GOVERNANCE FRAMEWORK: A STEP-BY-STEP GUIDE  Image: Why Managers Must Learn to Challenge Financial Assumptions  July 22, 2026  A corporate governance framework sets out how an...",
+                  "title": "How to build a corporate governance framework: a step-by-step guide",
+                  "type": "search_result",
+                  "url": "https://grc-mc.com/insights/how-to-build-a-corporate-governance-framework-a-step-by-step-guide?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "cms.gov",
+              "entries": [
+                {
+                  "attribution": "cms.gov",
+                  "pub_date": 1767744000,
+                  "ref_id": {
+                    "ref_index": 10,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "CMS GOVERNANCE, RISK, AND COMPLIANCE (GRC)  The GRC framework at CMS unifies governance, risk management, and compliance to identify and reduce risks in FISMA systems. It promotes continuous evaluati...",
+                  "title": "CMS Governance, Risk, and Compliance (GRC) | CMS Information Security and Privacy Program",
+                  "type": "search_result",
+                  "url": "https://security.cms.gov/learn/cms-governance-risk-and-compliance-grc?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            }
+          ],
+          "turn_exchange_id": "b942154f-0fa5-410b-8bd9-094bf0b7dfd2",
+          "working_turn_id": "b942154f-0fa5-410b-8bd9-094bf0b7dfd2"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524422.748929,
+        "weight": 1
+      },
+      "parent": "ddbc785a-b22a-4d7d-9340-003d03c732be"
+    },
+    "ddbc785a-b22a-4d7d-9340-003d03c732be": {
+      "children": [
+        "d7f2c512-e94e-452e-913b-98a7b6e7a1a2"
+      ],
+      "id": "ddbc785a-b22a-4d7d-9340-003d03c732be",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1785524412.370128,
+        "end_turn": null,
+        "id": "ddbc785a-b22a-4d7d-9340-003d03c732be",
+        "metadata": {
+          "can_save": false,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "auto",
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "message_type": "next",
+          "model_adjustments": [
+            "auto:smaller_model:reached_message_cap"
+          ],
+          "model_slug": "gpt-5-5-mini",
+          "model_switcher_deny": [],
+          "parent_id": "a55ad049-6865-4061-ab0f-82ed4be6d8a5",
+          "request_id": "78d8bb63-7164-4b8c-bb7e-8c891fe371e7",
+          "resolved_model_slug": "gpt-5-5-mini",
+          "turn_exchange_id": "b942154f-0fa5-410b-8bd9-094bf0b7dfd2",
+          "working_turn_id": "b942154f-0fa5-410b-8bd9-094bf0b7dfd2"
+        },
+        "recipient": "web",
+        "status": "finished_successfully",
+        "update_time": 1785524412.370128,
+        "weight": 1
+      },
+      "parent": "8d9616ea-9522-4aad-8977-d723d57e4985"
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://www.securends.com/blog/compliance-governance-framework/",
+    "https://docs.google.com/document/d/",
+    "https://www.progressive.com",
+    "https://www.riskwatch.com/grc-framework/?utm_source=chatgpt.com",
+    "https://www.securends.com/blog/compliance-governance-framework/?utm_source=chatgpt.com",
+    "https://www.riskwatch.com/grc-framework/",
+    "https://github.com/openclaw/openclaw",
+    "https://www.openai.com",
+    "https://www.statefarm.com"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "BGF Compliance Overview",
+  "update_time": 1785524424.901095,
+  "voice": null
+}

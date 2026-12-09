@@ -1,0 +1,343 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "6a6cefa9-10dc-83e8-ba54-d326e91dee82",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "create_time": 1785524152.964131,
+  "current_node": "658e61aa-4bb4-4cde-81b8-c48f113342da",
+  "default_model_slug": "auto",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "2b03b83c-332a-475f-a7aa-d81f693c984f": {
+      "children": [
+        "9ea2e815-7a7d-4fed-b11c-4faac80f9f9f"
+      ],
+      "id": "2b03b83c-332a-475f-a7aa-d81f693c984f",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1785524159.809918,
+        "end_turn": null,
+        "id": "2b03b83c-332a-475f-a7aa-d81f693c984f",
+        "metadata": {
+          "can_save": false,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "auto",
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "message_type": "next",
+          "model_slug": "gpt-5-5",
+          "model_switcher_deny": [],
+          "parent_id": "49f4ca38-71d8-4635-990d-a724ccc9cb35",
+          "request_id": "964ffd48-93a7-4897-b21d-f8fd8fca615c",
+          "resolved_model_slug": "gpt-5-5",
+          "turn_exchange_id": "a7ef709c-1e3f-401d-b230-da4e481b9b19",
+          "working_turn_id": "a7ef709c-1e3f-401d-b230-da4e481b9b19"
+        },
+        "recipient": "web",
+        "status": "finished_successfully",
+        "update_time": 1785524159.809918,
+        "weight": 1
+      },
+      "parent": "f2f08cd8-2672-4633-93bf-fd69629138da"
+    },
+    "658e61aa-4bb4-4cde-81b8-c48f113342da": {
+      "children": [],
+      "id": "658e61aa-4bb4-4cde-81b8-c48f113342da",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Perfect. This chat will serve as the **00_Governance** subsystem for the **Business Governance Framework (BGF)**.\n\nThe purpose of this subsystem is to define the governing rules that every other subsystem must follow. It is the highest authority within the framework and should change infrequently compared to the implementation subsystems.\n\nI recommend structuring it roughly as follows:\n\n1. **Purpose & Scope**\n   - Mission of the Business Governance Framework\n   - What is governed\n   - What is intentionally outside the scope\n\n2. **Governing Principles**\n   - Single source of truth\n   - Evidence over assumption\n   - Traceability\n   - Version control\n   - Auditability\n   - Automation-first\n   - Human oversight\n   - Continuous improvement\n\n3. **Authority Hierarchy**\n   - Governance\n   - Policies\n   - Standards\n   - Procedures\n   - Work Instructions\n   - Automation Rules\n   - Operational Records\n\n4. **Decision Governance**\n   - How decisions are proposed\n   - Review requirements\n   - Approval authority\n   - Versioning\n   - Deprecation process\n   - Exception handling\n\n5. **Document Governance**\n   - Naming conventions\n   - Metadata requirements\n   - Version numbering\n   - Lifecycle states (Draft → Review → Approved → Archived)\n\n6. **Risk & Compliance**\n   - Risk classification\n   - Control requirements\n   - Evidence retention\n   - Audit requirements\n\n7. **AI Governance**\n   - Approved AI roles\n   - Human approval requirements\n   - Verification standards\n   - Prompt governance\n   - AI-generated artifact handling\n\n8. **Framework Governance**\n   - How BGF governs itself\n   - Change management\n   - Framework evolution\n   - Compatibility between framework versions\n\n9. **Interfaces**\n   - Relationship to ACMP\n   - Relationship to future projects\n   - Integration requirements\n\n10. **Governance Charter**\n    - The foundational principles that every subsystem inherits.\n\nSince you've separated the projects, I would treat **BGF** as the permanent governance framework and **ACMP** as the first project that is governed by BGF. That allows future projects to reuse the same governance model instead of embedding governance inside each project. memcite"
+          ]
+        },
+        "create_time": 1785524204.74657,
+        "end_turn": true,
+        "id": "658e61aa-4bb4-4cde-81b8-c48f113342da",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [
+            {
+              "alt": null,
+              "end_idx": 2169,
+              "invalid": false,
+              "matched_text": "memcite",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 2160,
+              "type": "hidden"
+            }
+          ],
+          "conversation_context_citation_metadata_status": "marker_only",
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5",
+          "model_switcher_deny": [],
+          "parent_id": "f8a391a0-bf56-4d55-9714-ab2041b6daed",
+          "request_id": "019772dc-5c78-4842-857a-302606009c8b",
+          "resolved_model_slug": "gpt-5-5",
+          "search_result_groups": [],
+          "turn_exchange_id": "09900ab4-57e0-4dc9-95f3-60f1a2229e0e",
+          "working_turn_id": "09900ab4-57e0-4dc9-95f3-60f1a2229e0e"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524224.486697,
+        "weight": 1
+      },
+      "parent": "7fea0aa0-d71b-424c-97af-4bce9c4bcd95"
+    },
+    "7fea0aa0-d71b-424c-97af-4bce9c4bcd95": {
+      "children": [
+        "658e61aa-4bb4-4cde-81b8-c48f113342da"
+      ],
+      "id": "7fea0aa0-d71b-424c-97af-4bce9c4bcd95",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "00_Governance\n\nthis is the new governance chat for Business Governance Framework\n"
+          ]
+        },
+        "create_time": 1785524203.322,
+        "end_turn": null,
+        "id": "7fea0aa0-d71b-424c-97af-4bce9c4bcd95",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "019772dc-5c78-4842-857a-302606009c8b",
+          "turn_exchange_id": "09900ab4-57e0-4dc9-95f3-60f1a2229e0e",
+          "working_turn_id": "09900ab4-57e0-4dc9-95f3-60f1a2229e0e"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524224.557017,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "9ea2e815-7a7d-4fed-b11c-4faac80f9f9f": {
+      "children": [],
+      "id": "9ea2e815-7a7d-4fed-b11c-4faac80f9f9f",
+      "message": {
+        "author": {
+          "metadata": {
+            "real_author": "tool:web"
+          },
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "For the **AI Chat Migration Protocol (ACMP)** project, the **00_Governance** subsystem should be the authoritative layer that governs every other subsystem. It defines *what is allowed, who is responsible, how decisions are made, what quality standards apply, and how changes are controlled*. This aligns well with established governance practices, where governance establishes decision-making, accountability, and organizational control before implementation. citeturn0search12turn0search1\n\nI recommend structuring **00_Governance** like this:\n\n```text\n00_Governance/\n├── README.md\n├── GOVERNANCE_CHARTER.md\n├── GUIDING_PRINCIPLES.md\n├── DEFINITIONS.md\n├── ROLES_AND_RESPONSIBILITIES.md\n├── DECISION_AUTHORITY.md\n├── STANDARDS.md\n├── CHANGE_CONTROL.md\n├── VERSIONING_POLICY.md\n├── QUALITY_POLICY.md\n├── RISK_MANAGEMENT.md\n├── SECURITY_AND_PRIVACY.md\n├── AUDIT_REQUIREMENTS.md\n├── TRACEABILITY_POLICY.md\n├── DOCUMENT_LIFECYCLE.md\n├── REVIEW_PROCESS.md\n├── ACCEPTANCE_CRITERIA.md\n├── EXCEPTION_PROCESS.md\n├── GLOSSARY.md\n└── templates/\n    ├── decision_record.md\n    ├── governance_review.md\n    ├── exception_request.md\n    ├── standard_template.md\n    └── policy_template.md\n```\n\n### Responsibilities\n\nThis subsystem should answer questions such as:\n\n- What is ACMP trying to accomplish?\n- What principles can never be violated?\n- Who is allowed to approve architectural changes?\n- What constitutes an authoritative source?\n- How are conflicts resolved?\n- How is evidence collected?\n- How are documents versioned?\n- What must every subsystem comply with?\n- What is considered complete?\n- How is quality measured?\n\n### Relationship to the Other Subsystems\n\n```\n00_Governance\n        │\n        ├──01_Protocol\n        ├──02_Ingestion\n        ├──03_Extraction\n        ├──04_Verification\n        ├──05_Knowledge_Model\n        ├──06_Automation\n        ├──07_Reference\n        └──08_Roadmap\n```\n\nEvery subsystem inherits its rules from **00_Governance**.\n\n### Core Principles\n\nSome foundational principles worth codifying include:\n\n1. Single Source of Truth\n2. Traceability Before Trust\n3. Every Decision is Documented\n4. No Information Without Provenance\n5. Human Review Where Required\n6. Version Everything\n7. Reproducibility Over Convenience\n8. Automation Must Be Governed\n9. Evidence Over Assumption\n10. Continuous Improvement Through Controlled Change\n\n###"
+          ]
+        },
+        "create_time": 1785524159.819859,
+        "end_turn": true,
+        "id": "9ea2e815-7a7d-4fed-b11c-4faac80f9f9f",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [
+            {
+              "alt": "([ACPM Mexico](https://acmpmexico.org/wp-content/uploads/2025/10/ACMP_Standard_2.0.pdf?utm_source=chatgpt.com))",
+              "end_idx": 494,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "ACPM Mexico",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": 1762544248,
+                  "refs": [
+                    {
+                      "ref_index": 12,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 1,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [
+                    {
+                      "attribution": "Microsoft Learn",
+                      "pub_date": null,
+                      "snippet": "",
+                      "title": "Azure Management Overview - Azure Governance - Azure governance | Microsoft Learn",
+                      "url": "https://learn.microsoft.com/en-us/azure/governance/management-groups/azure-management?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "™\n© \nStandard for \nChange  \nManagement\n and \n ACMP",
+                  "url": "https://acmpmexico.org/wp-content/uploads/2025/10/ACMP_Standard_2.0.pdf?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search12turn0search1",
+              "prefix": null,
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://acmpmexico.org/wp-content/uploads/2025/10/ACMP_Standard_2.0.pdf",
+                "https://acmpmexico.org/wp-content/uploads/2025/10/ACMP_Standard_2.0.pdf?utm_source=chatgpt.com",
+                "https://learn.microsoft.com/en-us/azure/governance/management-groups/azure-management",
+                "https://learn.microsoft.com/en-us/azure/governance/management-groups/azure-management?utm_source=chatgpt.com"
+              ],
+              "start_idx": 461,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            }
+          ],
+          "default_model_slug": "auto",
+          "finish_details": {
+            "reason": "client_stopped",
+            "type": "interrupted"
+          },
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5",
+          "model_switcher_deny": [],
+          "parent_id": "b8047214-4537-4d50-b25f-3f74b9a36783",
+          "request_id": "964ffd48-93a7-4897-b21d-f8fd8fca615c",
+          "resolved_model_slug": "gpt-5-5",
+          "safe_urls": [
+            "https://acmpmexico.org/wp-content/uploads/2025/10/ACMP_Standard_2.0.pdf",
+            "https://acmpmexico.org/wp-content/uploads/2025/10/ACMP_Standard_2.0.pdf?utm_source=chatgpt.com",
+            "https://learn.microsoft.com/en-us/azure/governance/management-groups/azure-management",
+            "https://learn.microsoft.com/en-us/azure/governance/management-groups/azure-management?utm_source=chatgpt.com"
+          ],
+          "turn_exchange_id": "a7ef709c-1e3f-401d-b230-da4e481b9b19",
+          "working_turn_id": "a7ef709c-1e3f-401d-b230-da4e481b9b19"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524160.846397,
+        "weight": 1
+      },
+      "parent": "2b03b83c-332a-475f-a7aa-d81f693c984f"
+    },
+    "client-created-root": {
+      "children": [
+        "f2f08cd8-2672-4633-93bf-fd69629138da",
+        "7fea0aa0-d71b-424c-97af-4bce9c4bcd95"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    },
+    "f2f08cd8-2672-4633-93bf-fd69629138da": {
+      "children": [
+        "2b03b83c-332a-475f-a7aa-d81f693c984f"
+      ],
+      "id": "f2f08cd8-2672-4633-93bf-fd69629138da",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "00_Governance"
+          ]
+        },
+        "create_time": 1785524152.35,
+        "end_turn": null,
+        "id": "f2f08cd8-2672-4633-93bf-fd69629138da",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "964ffd48-93a7-4897-b21d-f8fd8fca615c",
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "a7ef709c-1e3f-401d-b230-da4e481b9b19",
+          "working_turn_id": "a7ef709c-1e3f-401d-b230-da4e481b9b19"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524168.544551,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://www.statefarm.com",
+    "https://learn.microsoft.com/en-us/azure/governance/management-groups/azure-management?utm_source=chatgpt.com",
+    "https://acmpmexico.org/wp-content/uploads/2025/10/ACMP_Standard_2.0.pdf?utm_source=chatgpt.com",
+    "https://learn.microsoft.com/en-us/azure/governance/management-groups/azure-management",
+    "https://acmpmexico.org/wp-content/uploads/2025/10/ACMP_Standard_2.0.pdf",
+    "https://github.com/openclaw/openclaw",
+    "https://www.openai.com",
+    "https://www.apple.com/",
+    "https://www.progressive.com",
+    "https://docs.google.com/document/d/"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "00_Governance Structure",
+  "update_time": 1785524224.628953,
+  "voice": null
+}

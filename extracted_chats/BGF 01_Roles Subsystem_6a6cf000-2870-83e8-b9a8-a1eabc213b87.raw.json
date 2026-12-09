@@ -1,0 +1,158 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "6a6cf000-2870-83e8-b9a8-a1eabc213b87",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "create_time": 1785524254.71919,
+  "current_node": "79b7d166-029d-4ae9-b7ce-06fae2d73adf",
+  "default_model_slug": "auto",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "79b7d166-029d-4ae9-b7ce-06fae2d73adf": {
+      "children": [],
+      "id": "79b7d166-029d-4ae9-b7ce-06fae2d73adf",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Perfect. We'll treat this chat as the **01_Roles** subsystem within the **Business Governance Framework (BGF)**.\n\nThe purpose of this subsystem is to define **who can do what**, independent of any specific business. It establishes responsibilities, authorities, accountabilities, capabilities, and interactions between actors.\n\nI recommend organizing it like this:\n\n```text\n01_Roles/\n├── README.md\n├── Role_Model.md\n├── Human_Roles.md\n├── AI_Roles.md\n├── Organizational_Roles.md\n├── External_Roles.md\n├── Authority_Model.md\n├── Responsibility_Model.md\n├── Capability_Model.md\n├── Decision_Rights.md\n├── Delegation_Model.md\n├── Separation_of_Duties.md\n└── RACI_Framework.md\n```\n\n### Scope of the Roles subsystem\n\nThis subsystem answers questions such as:\n\n- Who performs an action?\n- Who owns a process?\n- Who is accountable?\n- Who may approve?\n- Who may delegate?\n- Which AI agents have which authority?\n- What capabilities are required?\n- What permissions exist?\n- What duties must remain separated?\n\n---\n\n## Core Role Types\n\n### Human Roles\n\nExamples:\n\n- Business Owner\n- Executive\n- Manager\n- Employee\n- Contractor\n- Customer\n- Auditor\n- Administrator\n\n---\n\n### AI Roles\n\nRather than treating ChatGPT as \"one assistant,\" BGF treats AI as governed actors.\n\nExamples:\n\n- Governance Agent\n- Knowledge Agent\n- Research Agent\n- Extraction Agent\n- Verification Agent\n- Automation Agent\n- Documentation Agent\n- Planning Agent\n- Compliance Agent\n\nEach AI role has:\n\n- responsibilities\n- capabilities\n- permissions\n- limitations\n- escalation rules\n\n---\n\n### Organizational Roles\n\nThese represent positions within the governance structure rather than individuals.\n\nExamples:\n\n- Process Owner\n- Data Owner\n- System Owner\n- Product Owner\n- Service Owner\n- Policy Owner\n\n---\n\n### External Roles\n\nExamples:\n\n- Vendor\n- Client\n- Government Agency\n- Regulator\n- Financial Institution\n- Third-party Auditor\n\n---\n\n## Every role should define\n\n```yaml\nRole Name:\nRole Type:\nDescription:\n\nPurpose:\n\nResponsibilities:\n\nAuthorities:\n\nDecision Rights:\n\nRequired Capabilities:\n\nRequired Knowledge:\n\nInputs:\n\nOutputs:\n\nAccountabilities:\n\nConstraints:\n\nEscalation Path:\n\nDelegation Rules:\n\nInterfaces:\n\nRelated Policies:\n\nMetrics:\n```\n\n---\n\n## Relationship to the rest of BGF\n\n```\n00_Governance\n        │\n        ▼\n01_Roles\n        │\n        ▼\n02_Policies\n        │\n        ▼\n03_Processes\n        │\n        ▼\n04_Controls\n        │\n        ▼\n05_Risk\n        │\n        ▼\n06_Compliance\n```\n\nRoles provide the foundation because governance assigns responsibility before defining policies, processes, controls, and accountability.\n\nFor the ACMP and BGF projects, this subsystem will also define the AI governance model so that every AI agent has a clearly bounded role, explicit authority, and defined interfaces with other agents. This prevents capability overlap and establishes a governed multi-agent architecture rather than a collection of ad hoc assistants."
+          ]
+        },
+        "create_time": 1785524255.576331,
+        "end_turn": true,
+        "id": "79b7d166-029d-4ae9-b7ce-06fae2d73adf",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "61clff",
+              "preview_language": null,
+              "previewable": false
+            },
+            "1": {
+              "edited": false,
+              "id": "9khsoh",
+              "preview_language": null,
+              "previewable": false
+            },
+            "2": {
+              "edited": false,
+              "id": "obgmk9",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5",
+          "model_switcher_deny": [],
+          "parent_id": "01a214e3-fc03-41cd-9429-cff74f0250cb",
+          "request_id": "c8eaf0e1-c9c1-4ba1-8e09-d81bde13b677",
+          "resolved_model_slug": "gpt-5-5",
+          "search_result_groups": [],
+          "turn_exchange_id": "208a01e4-aaa4-4e12-845d-f6e2d3776572",
+          "working_turn_id": "208a01e4-aaa4-4e12-845d-f6e2d3776572"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524261.31328,
+        "weight": 1
+      },
+      "parent": "d131b684-c2fb-418f-892f-7f093bec8c76"
+    },
+    "client-created-root": {
+      "children": [
+        "d131b684-c2fb-418f-892f-7f093bec8c76"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    },
+    "d131b684-c2fb-418f-892f-7f093bec8c76": {
+      "children": [
+        "79b7d166-029d-4ae9-b7ce-06fae2d73adf"
+      ],
+      "id": "d131b684-c2fb-418f-892f-7f093bec8c76",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "we're in BGF and this is 01_Roles"
+          ]
+        },
+        "create_time": 1785524254.052,
+        "end_turn": null,
+        "id": "d131b684-c2fb-418f-892f-7f093bec8c76",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "c8eaf0e1-c9c1-4ba1-8e09-d81bde13b677",
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "208a01e4-aaa4-4e12-845d-f6e2d3776572",
+          "working_turn_id": "208a01e4-aaa4-4e12-845d-f6e2d3776572"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524268.371377,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://github.com/openclaw/openclaw",
+    "https://www.statefarm.com",
+    "https://www.openai.com",
+    "https://docs.google.com/document/d/",
+    "https://www.progressive.com",
+    "https://www.apple.com/"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "BGF 01_Roles Subsystem",
+  "update_time": 1785524268.42848,
+  "voice": null
+}

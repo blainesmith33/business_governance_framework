@@ -1,0 +1,146 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "6a6cf09c-ed58-83e8-ad83-d40d71067d89",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "create_time": 1785524394.372276,
+  "current_node": "4e31c4ac-7c4d-4c86-822d-d083e2db32df",
+  "default_model_slug": "auto",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "12322db8-04cf-4103-97bc-d28ba8681ffc": {
+      "children": [
+        "4e31c4ac-7c4d-4c86-822d-d083e2db32df"
+      ],
+      "id": "12322db8-04cf-4103-97bc-d28ba8681ffc",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "05_Knowledge for BGF"
+          ]
+        },
+        "create_time": 1785524393.687,
+        "end_turn": null,
+        "id": "12322db8-04cf-4103-97bc-d28ba8681ffc",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "f9534d82-84b8-4a5b-af73-67890b19b4e1",
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "93335bd6-adf5-4455-b1db-295c8ff7112e",
+          "working_turn_id": "93335bd6-adf5-4455-b1db-295c8ff7112e"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524412.75222,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "4e31c4ac-7c4d-4c86-822d-d083e2db32df": {
+      "children": [],
+      "id": "4e31c4ac-7c4d-4c86-822d-d083e2db32df",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Perfect. This chat will serve as the **05_Knowledge** subsystem for the **Business Governance Framework (BGF)**.\n\nI recommend defining this subsystem as follows:\n\n# 05_Knowledge\n\n## Purpose\n\nThe Knowledge subsystem governs **what the business knows, how that knowledge is organized, where it lives, who owns it, and how it is maintained.**\n\nUnlike Operations (which governs work) or Policies (which govern rules), Knowledge governs the business's institutional memory.\n\n---\n\n## Responsibilities\n\nThe subsystem defines:\n\n- Knowledge architecture\n- Information classification\n- Documentation standards\n- Knowledge ownership\n- Version control\n- Document lifecycle\n- Traceability\n- Source hierarchy\n- Knowledge validation\n- Retention and archival\n\n---\n\n## Scope\n\nExamples include:\n\n- SOPs\n- Policies\n- Procedures\n- Work Instructions\n- Templates\n- Forms\n- Business Rules\n- Decision Logs\n- ADRs\n- Meeting Records\n- Contracts\n- Reference Material\n- AI-generated knowledge\n- Human-authored knowledge\n\n---\n\n## Major Components\n\n### 05.01 Knowledge Architecture\n\nDefines:\n\n- document taxonomy\n- categories\n- hierarchy\n- relationships\n- metadata\n\n---\n\n### 05.02 Source of Truth\n\nDefines authoritative locations for every type of information.\n\nExamples:\n\n- Git Repository\n- Governance Repository\n- Legal Documents\n- Accounting System\n- CRM\n- ERP\n- HR System\n\nEvery piece of knowledge should have exactly one authoritative source.\n\n---\n\n### 05.03 Knowledge Lifecycle\n\nDefines\n\n- creation\n- review\n- approval\n- publication\n- revision\n- archival\n- retirement\n\n---\n\n### 05.04 Document Standards\n\nDefines\n\n- templates\n- naming conventions\n- formatting\n- version numbering\n- identifiers\n\n---\n\n### 05.05 Classification\n\nKnowledge levels such as\n\n- Public\n- Internal\n- Confidential\n- Restricted\n\nand handling requirements for each.\n\n---\n\n### 05.06 Ownership\n\nEvery document must identify:\n\n- Owner\n- Approver\n- Custodian\n- Review cycle\n\n---\n\n### 05.07 Version Control\n\nDefines:\n\n- revision history\n- semantic versioning\n- change logs\n- superseded documents\n- rollback procedures\n\n---\n\n### 05.08 Traceability\n\nEvery governing document should trace to:\n\n- governing policy\n- applicable authority\n- affected roles\n- operational procedures\n- verification requirements\n\nThis creates complete governance traceability.\n\n---\n\n### 05.09 Knowledge Quality\n\nDefines quality requirements such as:\n\n- Accuracy\n- Completeness\n- Consistency\n- Currency\n- Verifiability\n- Readability\n\n---\n\n### 05.10 AI Knowledge Governance\n\nDefines rules for AI-generated content.\n\nExamples:\n\n- attribution\n- verification requirements\n- approval workflow\n- confidence levels\n- prohibited autonomous changes\n- human review requirements\n\n---\n\n## Inputs\n\nReceives knowledge from:\n\n- Governance\n- Authority\n- Roles\n- Policies\n- Operations\n- External Regulations\n- Subject Matter Experts\n\n---\n\n## Outputs\n\nProvides trusted knowledge to:\n\n- Operations\n- Automation\n- AI systems\n- Employees\n- Customers (when applicable)\n- Auditors\n- Compliance activities\n\n---\n\n## Key Principles\n\n- Every fact has one authoritative source.\n- Every document has an owner.\n- Every document has a lifecycle.\n- Knowledge must be versioned.\n- Knowledge must be traceable.\n- Knowledge should be searchable.\n- AI may assist but does not become the authority.\n- Historical knowledge is preserved, not overwritten.\n\n---\n\n## Relationships Within BGF\n\n```text\n00_Governance\n      │\n      ▼\n01_Roles\n02_Authority\n03_Policies\n04_Operations\n      │\n      ▼\n05_Knowledge\n      │\n      ▼\n06_Automation\n      │\n      ▼\n07_Reference\n```\n\nIn this model, **05_Knowledge** acts as the organization's governed knowledge repository. It ensures that every policy, procedure, decision, and operational artifact has a defined owner, lifecycle, authoritative source, and traceable relationship to the rest of the Business Governance Framework."
+          ]
+        },
+        "create_time": 1785524394.968368,
+        "end_turn": true,
+        "id": "4e31c4ac-7c4d-4c86-822d-d083e2db32df",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "t9pqf4",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a6ceba2644081919bb4f7548565c9a6",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5",
+          "model_switcher_deny": [],
+          "parent_id": "348c4860-a05f-4323-9f63-ba568b41b97f",
+          "request_id": "f9534d82-84b8-4a5b-af73-67890b19b4e1",
+          "resolved_model_slug": "gpt-5-5",
+          "search_result_groups": [],
+          "turn_exchange_id": "93335bd6-adf5-4455-b1db-295c8ff7112e",
+          "working_turn_id": "93335bd6-adf5-4455-b1db-295c8ff7112e"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1785524403.99715,
+        "weight": 1
+      },
+      "parent": "12322db8-04cf-4103-97bc-d28ba8681ffc"
+    },
+    "client-created-root": {
+      "children": [
+        "12322db8-04cf-4103-97bc-d28ba8681ffc"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://github.com/openclaw/openclaw",
+    "https://www.openai.com",
+    "https://www.progressive.com",
+    "https://docs.google.com/document/d/",
+    "https://www.statefarm.com",
+    "https://www.apple.com/"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "05_Knowledge Subsystem BGF",
+  "update_time": 1785524412.826076,
+  "voice": null
+}
