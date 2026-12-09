@@ -4,7 +4,7 @@ Source: [archived subsystem discussion](../extracted_chats/BGF%20Compliance%20Ov
 
 Status: recovered draft; not approved or operational.
 
-The following historical design is preserved as a draft. Where historical subsystem numbering conflicts, the root README controls. Illustrative permissions and maturity claims are not actual grants or verified results.
+The following historical design is adapted as a draft. Original archives remain unchanged; current numbering and the [architecture reconciliation](../ARCHITECTURE_RECONCILIATION.md) control. Illustrative permissions and maturity claims are not actual grants or verified results.
 
 
 # 06_Compliance — Business Governance Framework (BGF)
@@ -483,7 +483,7 @@ If compliance cannot be demonstrated, it cannot be reliably governed.
 
 This establishes **06_Compliance** as the BGF compliance architecture baseline. It aligns with common Governance-Risk-Compliance (GRC) thinking, where governance, risk, controls, evidence, and reporting operate as an integrated system. turn0search1
 
-Next natural subsystem after this would be **07_Risk** if BGF follows a full Governance → Authority → Policy → Operations → Knowledge → Compliance → Risk lifecycle, or **07_Integration** if the goal is connecting the subsystems into a working framework.
+The established next subsystem is 07_AI; risk and integration remain cross-cutting concerns.
 
 
 ## Reconstructed companion documents

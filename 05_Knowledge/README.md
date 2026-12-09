@@ -4,7 +4,7 @@ Source: [archived subsystem discussion](../extracted_chats/05_Knowledge%20Subsys
 
 Status: recovered draft; not approved or operational.
 
-The following historical design is preserved as a draft. Where historical subsystem numbering conflicts, the root README controls. Illustrative permissions and maturity claims are not actual grants or verified results.
+The following historical design is adapted as a draft. Original archives remain unchanged; current numbering and the [architecture reconciliation](../ARCHITECTURE_RECONCILIATION.md) control. Illustrative permissions and maturity claims are not actual grants or verified results.
 
 
 Perfect. This chat will serve as the **05_Knowledge** subsystem for the **Business Governance Framework (BGF)**.
@@ -251,10 +251,10 @@ Provides trusted knowledge to:
 05_Knowledge
       │
       ▼
-06_Automation
+06_Compliance
       │
       ▼
-07_Reference
+07_AI
 ```
 
 In this model, **05_Knowledge** acts as the organization's governed knowledge repository. It ensures that every policy, procedure, decision, and operational artifact has a defined owner, lifecycle, authoritative source, and traceable relationship to the rest of the Business Governance Framework.

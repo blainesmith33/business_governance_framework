@@ -8,11 +8,7 @@ BGF establishes the rules by which people, AI systems, policies, operational pro
 
 ## Project Status
 
-BGF is currently in the **conceptual architecture and foundational development stage**.
-
-The framework's major areas of responsibility have been separated and its intended governance boundary has been established. Detailed role definitions, authority matrices, policy lifecycles, operational controls, compliance mechanisms, AI permissions, implementation templates, and supporting validation methods still require formal development.
-
-This repository should therefore be understood as the foundation of a reusable governance system—not a completed operational governance standard or a finished governance package.
+BGF is in documented conceptual architecture and foundational specification development, progressing toward (not certified at) maturity Level 1. All ten subsystem directories exist. The repository contains 142 tracked files, including 24 historical chat exports, recovered subsystem designs and draft companion documents. No operational software, approved governance package, runtime tests, technical integrations or business pilot are demonstrated. See [artifact recovery register](ARTIFACT_RECOVERY_REGISTER.md) and [architecture reconciliation](ARCHITECTURE_RECONCILIATION.md).
 
 ## Why BGF Exists
 
@@ -66,7 +62,7 @@ BGF organizes governance as a connected chain:
 
 ## Repository Structure
 
-BGF is organized into ten closely related areas:
+BGF is organized into ten existing subsystem directories, each containing a recovered design and draft companion artifacts:
 
 | Area | Purpose |
 | --- | --- |
@@ -257,7 +253,7 @@ As BGF matures, the repository is expected to include:
 
 ## Development Roadmap
 
-The immediate development direction is to:
+Repository scaffolding is established. The immediate development direction is to:
 
 1. Formalize the framework's foundational governance, scope, principles, and boundaries.
 2. Define the recognized human, organizational, and AI role model.

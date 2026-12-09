@@ -4,7 +4,7 @@ Source: [archived subsystem discussion](../extracted_chats/09%20Roadmap%20Overvi
 
 Status: recovered draft; not approved or operational.
 
-The following historical design is preserved as a draft. Where historical subsystem numbering conflicts, the root README controls. Illustrative permissions and maturity claims are not actual grants or verified results.
+The following historical design is adapted as a draft. Original archives remain unchanged; current numbering and the [architecture reconciliation](../ARCHITECTURE_RECONCILIATION.md) control. Illustrative permissions and maturity claims are not actual grants or verified results.
 
 
 # 09_Roadmap — Business Governance Framework (BGF)
@@ -74,29 +74,7 @@ Roadmap stages should introduce:
 - intelligence
 - optimization
 
-This follows the principle that governance programs mature through iterative implementation rather than one-time creation. turn0search9
-
----
-
-## 2. Strategy Drives Roadmap
-
-The roadmap must always connect:
-
-```
-Vision
-  ↓
-Business Objectives
-  ↓
-Governance Requirements
-  ↓
-Capabilities
-  ↓
-Implementation Work
-  ↓
-Measured Outcomes
-```
-
-A roadmap is not a task list. It is the controlled progression toward a target operating model. turn0search8
+This follows the principle that governance programs mature through iterative implementation rather than one-time creation. turn0search9
 
 ---
 
@@ -132,7 +110,7 @@ Deliverables:
 
 Status:
 
-✅ Designed
+Conceptual design recorded; approval and validation pending.
 
 ---
 

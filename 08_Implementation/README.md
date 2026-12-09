@@ -4,7 +4,7 @@ Source: [archived subsystem discussion](../extracted_chats/08%20Implementation%2
 
 Status: recovered draft; not approved or operational.
 
-The following historical design is preserved as a draft. Where historical subsystem numbering conflicts, the root README controls. Illustrative permissions and maturity claims are not actual grants or verified results.
+The following historical design is adapted as a draft. Original archives remain unchanged; current numbering and the [architecture reconciliation](../ARCHITECTURE_RECONCILIATION.md) control. Illustrative permissions and maturity claims are not actual grants or verified results.
 
 
 Created: **08_Implementation** for the **Business Governance Framework (BGF)** project.

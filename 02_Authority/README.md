@@ -4,7 +4,7 @@ Source: [archived subsystem discussion](../extracted_chats/02_Authority%20in%20B
 
 Status: recovered draft; not approved or operational.
 
-The following historical design is preserved as a draft. Where historical subsystem numbering conflicts, the root README controls. Illustrative permissions and maturity claims are not actual grants or verified results.
+The following historical design is adapted as a draft. Original archives remain unchanged; current numbering and the [architecture reconciliation](../ARCHITECTURE_RECONCILIATION.md) control. Illustrative permissions and maturity claims are not actual grants or verified results.
 
 
 Excellent. We'll treat **02_Authority** as the subsystem that defines **who has the legal and operational right to make decisions** within the Business Governance Framework (BGF). This subsystem sits between **01_Roles** ("who exists") and the policies/protocols that govern their behavior.
@@ -208,10 +208,10 @@ This subsystem depends on:
 And is used by:
 
 - **03_Policies**
-- **04_Decisions**
-- **05_Processes**
+- **04_Operations**
+- **05_Knowledge**
 - **06_Compliance**
-- **07_Automation**
+- **07_AI**
 
 ---
 

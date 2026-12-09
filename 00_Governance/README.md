@@ -4,7 +4,7 @@ Source: [archived subsystem discussion](../extracted_chats/00_Governance%20Struc
 
 Status: recovered draft; not approved or operational.
 
-The following historical design is preserved as a draft. Where historical subsystem numbering conflicts, the root README controls. Illustrative permissions and maturity claims are not actual grants or verified results.
+The following historical design is adapted as a draft. Original archives remain unchanged; current numbering and the [architecture reconciliation](../ARCHITECTURE_RECONCILIATION.md) control. Illustrative permissions and maturity claims are not actual grants or verified results.
 
 
 Perfect. This chat will serve as the **00_Governance** subsystem for the **Business Governance Framework (BGF)**.

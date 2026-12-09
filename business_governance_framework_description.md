@@ -73,3 +73,8 @@ It is not yet a completed operational governance standard. Many of its detailed 
 ## Concise project-list description
 
 **Business Governance Framework (BGF)** is a reusable framework for governing human- and AI-assisted businesses. It defines organizational roles, authority, policies, operations, knowledge management, compliance, AI boundaries, and implementation requirements so that business decisions and activities remain transparent, authorized, accountable, and auditable. It serves as the constitutional layer that individual businesses can adopt while keeping their own business-specific policies and records separate.
+
+
+## Repository reconciliation update — 2026-12-09
+
+BGF is in documented conceptual architecture and foundational specification development, progressing toward (not certified at) maturity Level 1. All ten subsystem directories exist. The repository contains 142 tracked files, including 24 historical chat exports, recovered subsystem designs and draft companion documents. No operational software, approved governance package, runtime tests, technical integrations or business pilot are demonstrated. See [artifact recovery register](ARTIFACT_RECOVERY_REGISTER.md) and [architecture reconciliation](ARCHITECTURE_RECONCILIATION.md).

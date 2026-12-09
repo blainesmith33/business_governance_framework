@@ -4,7 +4,7 @@ Source: [archived subsystem discussion](../extracted_chats/BGF%2004%20Operations
 
 Status: recovered draft; not approved or operational.
 
-The following historical design is preserved as a draft. Where historical subsystem numbering conflicts, the root README controls. Illustrative permissions and maturity claims are not actual grants or verified results.
+The following historical design is adapted as a draft. Original archives remain unchanged; current numbering and the [architecture reconciliation](../ARCHITECTURE_RECONCILIATION.md) control. Illustrative permissions and maturity claims are not actual grants or verified results.
 
 
 For the **Business Governance Framework (BGF)**, **04_Operations** is the subsystem that transforms governance into repeatable daily execution. While the Governance Structure defines *what exists*, Roles define *who acts*, Authority defines *who decides*, and Policies define *what rules exist*, the Operations subsystem defines **how governance is actually performed on an ongoing basis**. turn0search0
@@ -251,11 +251,11 @@ Operations depends on:
 
 Operations provides execution support for:
 
-- **05_Compliance**
-- **06_Risk**
-- **07_Audit**
-- **08_Reporting**
-- **09_Continuous_Improvement**
+- **06_Compliance**
+- Risk management (00_Governance / 06_Compliance)
+- Audit (06_Compliance)
+- Reporting (04_Operations / 06_Compliance)
+- Continuous improvement (04_Operations / 09_Roadmap)
 
 ---
 

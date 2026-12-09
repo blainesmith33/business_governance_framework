@@ -106,3 +106,21 @@ Baseline: ea29fe3723d104047e9f9d040debbaa57bd3bf95. Recovered subsystem designs 
 - [09_Roadmap/Dependency_Map.md](09_Roadmap/Dependency_Map.md)
 - [09_Roadmap/Maturity_Model.md](09_Roadmap/Maturity_Model.md)
 - [09_Roadmap/Roadmap_Change_Control.md](09_Roadmap/Roadmap_Change_Control.md)
+
+
+## Second-pass reconciliation
+
+Input baseline: `037eeeb0d6d6fef3e48654014f0cda1fcf94e219`. All 12 raw archives inspected for artifact candidates. The alternate ACMP governance branch is excluded: its named files are ACMP proposals, not missing BGF files. Governance principles, definitions, risk and interfaces are independently supported by the active BGF discussion. Operational directories and compliance record types are represented as reusable guidance, not live business records. Future AI expansion modules, policy domain examples, roadmap software/database proposals and business-specific records remain planned concepts, not recovered completed artifacts.
+
+- [00_Governance/Guiding_Principles.md](00_Governance/Guiding_Principles.md) — reconstructed draft
+- [00_Governance/Definitions.md](00_Governance/Definitions.md) — reconstructed draft
+- [00_Governance/Risk_and_Compliance.md](00_Governance/Risk_and_Compliance.md) — reconstructed draft
+- [00_Governance/Framework_Interfaces.md](00_Governance/Framework_Interfaces.md) — reconstructed draft
+- [04_Operations/SOPs/README.md](04_Operations/SOPs/README.md) — reconstructed draft
+- [04_Operations/Templates/README.md](04_Operations/Templates/README.md) — reconstructed draft
+- [04_Operations/Checklists/README.md](04_Operations/Checklists/README.md) — reconstructed draft
+- [04_Operations/Records/README.md](04_Operations/Records/README.md) — reconstructed draft
+- [06_Compliance/Compliance_Artifact_Types.md](06_Compliance/Compliance_Artifact_Types.md) — reconstructed draft
+- [Architecture reconciliation](ARCHITECTURE_RECONCILIATION.md) — structural decisions and lifecycle vocabulary.
+
+Semantic completeness and individual companion-document validation are not certified.

@@ -1,11 +1,21 @@
 # PROJECT_STATUS — business_governance_framework
 
-Reviewed: 2026-12-08.
+Reviewed: 2026-12-09. Input baseline: `037eeeb0d6d6fef3e48654014f0cda1fcf94e219`.
 
-## Current state and next work
+## Current state
 
-Conceptual architecture and foundational development. Only README and framework description are tracked. Authority roles, policy lifecycle, operational controls, compliance, AI permissions and implementation templates remain to be formalized. Next: develop charter and authority matrix, then validate through a real business implementation.
+BGF is in documented conceptual architecture and foundational specification development, progressing toward (not certified at) maturity Level 1. All ten subsystem directories exist. The repository contains 142 tracked files, including 24 historical chat exports, recovered subsystem designs and draft companion documents. No operational software, approved governance package, runtime tests, technical integrations or business pilot are demonstrated. See [artifact recovery register](ARTIFACT_RECOVERY_REGISTER.md) and [architecture reconciliation](ARCHITECTURE_RECONCILIATION.md).
 
-## Verification scope
+## Completed
 
-Static repository tree and README review; historical results are not independently reproduced. No runtime tests, implementation changes or lifecycle approvals performed. See [README.md](README.md) for detailed context.
+- Initial recovery: 105 new Markdown documents, including ten subsystem designs and 94 draft scaffolds.
+- Second pass: nine additional draft documents and an architecture reconciliation record; historical numbering corrections and working ownership boundaries.
+- Original conversation archives retained unchanged.
+
+## Next work
+
+Formalize charter and terminology; define interfaces and conflict resolution; develop role and authority models; specify policy lifecycle, operational evidence, knowledge interfaces, compliance and AI controls; validate an end-to-end scenario before a business pilot.
+
+## Limitations
+
+All 12 raw archives inspected for artifact candidates; exhaustive semantic reconciliation and individual companion-document validation are not certified. Drafts are not approved requirements. Future AI expansion modules and software capabilities remain proposals. No runtime or business validation performed. Local synchronization must be verified by the repository operator.
