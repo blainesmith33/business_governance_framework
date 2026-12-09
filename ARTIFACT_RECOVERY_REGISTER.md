@@ -136,3 +136,22 @@ All 99 companion documents checked in bounded batches for relative link targets,
 ## Historical semantic review — 2026-12-09
 
 Reviewed substantive BGF subsystem text from all ten subsystem raw exports, the chat structure overview and project-description conversation. Expanded 24 companion drafts with omitted historical design elements in two commits. Alternate ACMP branch excluded. The project-description conversation includes repeated drafts and tool-related messages; no additional completed artifact identified beyond the existing description. This is a targeted semantic recovery pass, not exhaustive requirement-by-requirement certification. Original archives remain unchanged. Detailed specifications and approval remain pending.
+
+## Artifact existence reconciliation — final pass
+
+Scope: all 12 Markdown exports and 12 matching raw JSON exports, including alternate textual messages. Compared explicit filenames, named deliverables, subsystem components and proposed artifact families with the repository tree. All 34 explicitly named BGF Markdown destinations (13 Roles including README, 10 Operations, 10 Implementation, 1 root description) exist. AGENTS.md was mentioned conditionally as an existing instruction file, not requested as a deliverable. The alternate ACMP governance branch is outside BGF. The ten subsystem designs and named companion deliverables are present. Operational SOPs, templates, checklists and records have directory indexes; individual business-specific records were not supplied in the chats. Compliance artifact families are documented in Compliance_Artifact_Types.md. Future AI modules are roadmap proposals, not completed missing artifacts. The roadmap additionally calls for architecture diagrams and risk registers; draft standalone artifacts were added in this pass. No other identifiable missing BGF document was found in the supplied exports. This closes the artifact-existence reconciliation, not specification development or requirements certification. Traceability files from the earlier expanded audit are retained unchanged pending owner direction.
+
+| Source conversation | Artifact destination |
+|---|---|
+| Governance | 00_Governance/ |
+| Roles | 01_Roles/ |
+| Authority | 02_Authority/ |
+| Policies | 03_Policies/ |
+| Operations | 04_Operations/ |
+| Knowledge | 05_Knowledge/ |
+| Compliance | 06_Compliance/ |
+| AI | 07_AI/ |
+| Implementation | 08_Implementation/ |
+| Roadmap | 09_Roadmap/; 00_Governance/Architecture_Diagrams.md; 06_Compliance/Risk_Register.md |
+| Chat Structure | README.md; ARCHITECTURE_RECONCILIATION.md |
+| Business Governance Framework | business_governance_framework_description.md |
