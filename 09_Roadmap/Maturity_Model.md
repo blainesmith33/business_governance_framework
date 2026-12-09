@@ -26,3 +26,9 @@ Use the [subsystem design](README.md) for the historical rationale and detailed 
 ## Open decisions
 
 Actual assignments, thresholds, review cadence, applicable obligations and implementation mechanisms remain subject to authorized review where relevant.
+
+## Historical design requirements — reconciliation
+
+Level 0: informal decisions, undocumented processes, tribal knowledge. Level 1: identified roles, written policies, basic ownership. Level 2: repeatable workflows, governance meetings, controlled changes. Level 3: connected systems, measured compliance, centralized knowledge. Level 4: automated workflows, active monitoring, generated reports. Level 5: AI-assisted decisions, predictive governance, continuous optimization.
+
+These are recovered design proposals, not approved controls. See the source archive linked above.

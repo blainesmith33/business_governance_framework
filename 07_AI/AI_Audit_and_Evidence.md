@@ -28,3 +28,9 @@ Use the [subsystem design](README.md) for the historical rationale and detailed 
 ## Open decisions
 
 Actual assignments, thresholds, review cadence, applicable obligations and implementation mechanisms remain subject to authorized review where relevant.
+
+## Historical design requirements — reconciliation
+
+Include prompt records, input sources, output results, reviews, risk assessments and escalations. Governance-level prompt governance and AI-generated artifact handling require further definition.
+
+These are recovered design proposals, not approved controls. See the source archive linked above.

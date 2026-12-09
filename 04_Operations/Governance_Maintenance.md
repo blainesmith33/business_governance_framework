@@ -23,3 +23,9 @@ Use the [subsystem design](README.md) for the historical rationale and detailed 
 ## Open decisions
 
 Actual assignments, thresholds, review cadence, applicable obligations and implementation mechanisms remain subject to authorized review where relevant.
+
+## Historical design requirements — reconciliation
+
+Review references and maintain templates in addition to role, authority, policy and register maintenance.
+
+These are recovered design proposals, not approved controls. See the source archive linked above.

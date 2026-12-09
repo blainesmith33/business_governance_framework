@@ -28,3 +28,9 @@ Use the [subsystem design](README.md) for the historical rationale and detailed 
 ## Open decisions
 
 Actual assignments, thresholds, review cadence, applicable obligations and implementation mechanisms remain subject to authorized review where relevant.
+
+## Historical design requirements — reconciliation
+
+Historical success criteria: traceable decision authority, policies connected to operations, preserved knowledge, measurable compliance, bounded AI and continuous improvement. Near-term proposals include documentation standards, governance database model, policy lifecycle, role/authority mapping and compliance tracking; medium-term proposals include governance application, workflow engine, knowledge, audit and automation.
+
+These are recovered design proposals, not approved controls. See the source archive linked above.

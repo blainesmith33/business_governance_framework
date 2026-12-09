@@ -23,3 +23,9 @@ Use the [subsystem design](README.md) for the historical rationale and detailed 
 ## Open decisions
 
 Actual assignments, thresholds, review cadence, applicable obligations and implementation mechanisms remain subject to authorized review where relevant.
+
+## Historical design requirements — reconciliation
+
+Verification record includes expected result, AI output, human assessment, correction and final decision.
+
+These are recovered design proposals, not approved controls. See the source archive linked above.

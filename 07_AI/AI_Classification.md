@@ -24,3 +24,9 @@ Use the [subsystem design](README.md) for the historical rationale and detailed 
 ## Open decisions
 
 Actual assignments, thresholds, review cadence, applicable obligations and implementation mechanisms remain subject to authorized review where relevant.
+
+## Historical design requirements — reconciliation
+
+Level 0: user responsibility and output review. Level 1: approved sources, logging and human validation. Level 2: formal approval, risk assessment and monitoring. Level 3: permission boundaries, human escalation, continuous monitoring and emergency shutdown procedures.
+
+These are recovered design proposals, not approved controls. See the source archive linked above.

@@ -132,3 +132,7 @@ At baseline `7a81f82d4de1b078bbda34f1aa6f1b96d6c18369`, all 14 subsystem and nes
 ## Companion structural validation — 2026-12-09
 
 All 99 companion documents checked in bounded batches for relative link targets, draft status and literal TBD entries. No broken relative links; all 99 retain draft status. 504 literal TBD entries counted across batches (57 + 99 + 191 + 157). These are placeholders, not independent requirements or completed specifications. Four nested operational READMEs and ten subsystem READMEs were checked separately. Historical semantic completeness and source-to-requirement fidelity remain unverified; no approval or implementation implied.
+
+## Historical semantic review — 2026-12-09
+
+Reviewed substantive BGF subsystem text from all ten subsystem raw exports, the chat structure overview and project-description conversation. Expanded 24 companion drafts with omitted historical design elements in two commits. Alternate ACMP branch excluded. The project-description conversation includes repeated drafts and tool-related messages; no additional completed artifact identified beyond the existing description. This is a targeted semantic recovery pass, not exhaustive requirement-by-requirement certification. Original archives remain unchanged. Detailed specifications and approval remain pending.
