@@ -1,186 +1,186 @@
-# Source inventory
+# Source-to-draft mapping
 
 [Original archive](../extracted_chats/05_Knowledge%20Subsystem%20BGF_6a6cf09c-ed58-83e8-ad83-d40d71067d89.raw.json)
 
-Source coordinate: message ID, part, line. Inventory only; not requirement certification.
+Each nonblank source line is indexed. Destinations are manually selected by historical section; coverage and approval are not certified. Examples are not binding rules.
 
-| Coordinate | Role | Text | Disposition |
+| Source coordinate | Text | Disposition | Destination |
 |---|---|---|---|
-| 12322db8-04cf-4103-97bc-d28ba8681ffc:1:1 | user | 05_Knowledge for BGF | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:1 | assistant | Perfect. This chat will serve as the **05_Knowledge** subsystem for the **Business Governance Framework (BGF)**. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:3 | assistant | I recommend defining this subsystem as follows: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:5 | assistant | # 05_Knowledge | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:7 | assistant | ## Purpose | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:9 | assistant | The Knowledge subsystem governs **what the business knows, how that knowledge is organized, where it lives, who owns it, and how it is maintained.** | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:11 | assistant | Unlike Operations (which governs work) or Policies (which govern rules), Knowledge governs the business's institutional memory. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:13 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:15 | assistant | ## Responsibilities | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:17 | assistant | The subsystem defines: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:19 | assistant | - Knowledge architecture | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:20 | assistant | - Information classification | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:21 | assistant | - Documentation standards | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:22 | assistant | - Knowledge ownership | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:23 | assistant | - Version control | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:24 | assistant | - Document lifecycle | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:25 | assistant | - Traceability | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:26 | assistant | - Source hierarchy | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:27 | assistant | - Knowledge validation | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:28 | assistant | - Retention and archival | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:30 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:32 | assistant | ## Scope | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:34 | assistant | Examples include: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:36 | assistant | - SOPs | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:37 | assistant | - Policies | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:38 | assistant | - Procedures | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:39 | assistant | - Work Instructions | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:40 | assistant | - Templates | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:41 | assistant | - Forms | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:42 | assistant | - Business Rules | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:43 | assistant | - Decision Logs | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:44 | assistant | - ADRs | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:45 | assistant | - Meeting Records | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:46 | assistant | - Contracts | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:47 | assistant | - Reference Material | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:48 | assistant | - AI-generated knowledge | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:49 | assistant | - Human-authored knowledge | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:51 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:53 | assistant | ## Major Components | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:55 | assistant | ### 05.01 Knowledge Architecture | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:57 | assistant | Defines: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:59 | assistant | - document taxonomy | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:60 | assistant | - categories | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:61 | assistant | - hierarchy | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:62 | assistant | - relationships | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:63 | assistant | - metadata | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:65 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:67 | assistant | ### 05.02 Source of Truth | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:69 | assistant | Defines authoritative locations for every type of information. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:71 | assistant | Examples: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:73 | assistant | - Git Repository | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:74 | assistant | - Governance Repository | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:75 | assistant | - Legal Documents | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:76 | assistant | - Accounting System | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:77 | assistant | - CRM | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:78 | assistant | - ERP | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:79 | assistant | - HR System | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:81 | assistant | Every piece of knowledge should have exactly one authoritative source. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:83 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:85 | assistant | ### 05.03 Knowledge Lifecycle | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:87 | assistant | Defines | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:89 | assistant | - creation | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:90 | assistant | - review | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:91 | assistant | - approval | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:92 | assistant | - publication | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:93 | assistant | - revision | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:94 | assistant | - archival | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:95 | assistant | - retirement | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:97 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:99 | assistant | ### 05.04 Document Standards | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:101 | assistant | Defines | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:103 | assistant | - templates | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:104 | assistant | - naming conventions | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:105 | assistant | - formatting | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:106 | assistant | - version numbering | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:107 | assistant | - identifiers | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:109 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:111 | assistant | ### 05.05 Classification | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:113 | assistant | Knowledge levels such as | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:115 | assistant | - Public | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:116 | assistant | - Internal | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:117 | assistant | - Confidential | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:118 | assistant | - Restricted | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:120 | assistant | and handling requirements for each. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:122 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:124 | assistant | ### 05.06 Ownership | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:126 | assistant | Every document must identify: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:128 | assistant | - Owner | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:129 | assistant | - Approver | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:130 | assistant | - Custodian | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:131 | assistant | - Review cycle | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:133 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:135 | assistant | ### 05.07 Version Control | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:137 | assistant | Defines: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:139 | assistant | - revision history | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:140 | assistant | - semantic versioning | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:141 | assistant | - change logs | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:142 | assistant | - superseded documents | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:143 | assistant | - rollback procedures | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:145 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:147 | assistant | ### 05.08 Traceability | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:149 | assistant | Every governing document should trace to: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:151 | assistant | - governing policy | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:152 | assistant | - applicable authority | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:153 | assistant | - affected roles | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:154 | assistant | - operational procedures | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:155 | assistant | - verification requirements | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:157 | assistant | This creates complete governance traceability. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:159 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:161 | assistant | ### 05.09 Knowledge Quality | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:163 | assistant | Defines quality requirements such as: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:165 | assistant | - Accuracy | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:166 | assistant | - Completeness | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:167 | assistant | - Consistency | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:168 | assistant | - Currency | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:169 | assistant | - Verifiability | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:170 | assistant | - Readability | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:172 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:174 | assistant | ### 05.10 AI Knowledge Governance | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:176 | assistant | Defines rules for AI-generated content. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:178 | assistant | Examples: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:180 | assistant | - attribution | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:181 | assistant | - verification requirements | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:182 | assistant | - approval workflow | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:183 | assistant | - confidence levels | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:184 | assistant | - prohibited autonomous changes | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:185 | assistant | - human review requirements | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:187 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:189 | assistant | ## Inputs | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:191 | assistant | Receives knowledge from: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:193 | assistant | - Governance | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:194 | assistant | - Authority | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:195 | assistant | - Roles | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:196 | assistant | - Policies | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:197 | assistant | - Operations | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:198 | assistant | - External Regulations | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:199 | assistant | - Subject Matter Experts | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:201 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:203 | assistant | ## Outputs | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:205 | assistant | Provides trusted knowledge to: | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:207 | assistant | - Operations | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:208 | assistant | - Automation | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:209 | assistant | - AI systems | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:210 | assistant | - Employees | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:211 | assistant | - Customers (when applicable) | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:212 | assistant | - Auditors | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:213 | assistant | - Compliance activities | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:215 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:217 | assistant | ## Key Principles | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:219 | assistant | - Every fact has one authoritative source. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:220 | assistant | - Every document has an owner. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:221 | assistant | - Every document has a lifecycle. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:222 | assistant | - Knowledge must be versioned. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:223 | assistant | - Knowledge must be traceable. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:224 | assistant | - Knowledge should be searchable. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:225 | assistant | - AI may assist but does not become the authority. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:226 | assistant | - Historical knowledge is preserved, not overwritten. | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:228 | assistant | --- | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:230 | assistant | ## Relationships Within BGF | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:232 | assistant | &#96;&#96;&#96;text | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:233 | assistant | 00_Governance | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:234 | assistant |       │ | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:235 | assistant |       ▼ | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:236 | assistant | 01_Roles | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:237 | assistant | 02_Authority | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:238 | assistant | 03_Policies | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:239 | assistant | 04_Operations | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:240 | assistant |       │ | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:241 | assistant |       ▼ | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:242 | assistant | 05_Knowledge | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:243 | assistant |       │ | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:244 | assistant |       ▼ | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:245 | assistant | 06_Automation | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:246 | assistant |       │ | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:247 | assistant |       ▼ | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:248 | assistant | 07_Reference | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:249 | assistant | &#96;&#96;&#96; | Pending semantic mapping |
-| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:251 | assistant | In this model, **05_Knowledge** acts as the organization's governed knowledge repository. It ensures that every policy, procedure, decision, and operational artifact has a defined owner, lifecycle, authoritative source, and traceable relationship to the rest of the Business Governance Framework. | Pending semantic mapping |
+| 12322db8-04cf-4103-97bc-d28ba8681ffc:1:1 | 05_Knowledge for BGF | Context |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:1 | Perfect. This chat will serve as the **05_Knowledge** subsystem for the **Business Governance Framework (BGF)**. | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:3 | I recommend defining this subsystem as follows: | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:5 | # 05_Knowledge | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:7 | ## Purpose | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:9 | The Knowledge subsystem governs **what the business knows, how that knowledge is organized, where it lives, who owns it, and how it is maintained.** | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:11 | Unlike Operations (which governs work) or Policies (which govern rules), Knowledge governs the business's institutional memory. | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:13 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:15 | ## Responsibilities | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:17 | The subsystem defines: | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:19 | - Knowledge architecture | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:20 | - Information classification | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:21 | - Documentation standards | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:22 | - Knowledge ownership | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:23 | - Version control | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:24 | - Document lifecycle | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:25 | - Traceability | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:26 | - Source hierarchy | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:27 | - Knowledge validation | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:28 | - Retention and archival | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:30 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:32 | ## Scope | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:34 | Examples include: | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:36 | - SOPs | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:37 | - Policies | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:38 | - Procedures | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:39 | - Work Instructions | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:40 | - Templates | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:41 | - Forms | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:42 | - Business Rules | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:43 | - Decision Logs | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:44 | - ADRs | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:45 | - Meeting Records | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:46 | - Contracts | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:47 | - Reference Material | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:48 | - AI-generated knowledge | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:49 | - Human-authored knowledge | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:51 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:53 | ## Major Components | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:55 | ### 05.01 Knowledge Architecture | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:57 | Defines: | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:59 | - document taxonomy | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:60 | - categories | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:61 | - hierarchy | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:62 | - relationships | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:63 | - metadata | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:65 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:67 | ### 05.02 Source of Truth | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:69 | Defines authoritative locations for every type of information. | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:71 | Examples: | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:73 | - Git Repository | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:74 | - Governance Repository | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:75 | - Legal Documents | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:76 | - Accounting System | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:77 | - CRM | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:78 | - ERP | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:79 | - HR System | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:81 | Every piece of knowledge should have exactly one authoritative source. | Draft destination; coverage not certified | [05_Knowledge/Source_of_Truth.md](../05_Knowledge/Source_of_Truth.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:83 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:85 | ### 05.03 Knowledge Lifecycle | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Lifecycle.md](../05_Knowledge/Knowledge_Lifecycle.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:87 | Defines | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Lifecycle.md](../05_Knowledge/Knowledge_Lifecycle.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:89 | - creation | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Lifecycle.md](../05_Knowledge/Knowledge_Lifecycle.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:90 | - review | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Lifecycle.md](../05_Knowledge/Knowledge_Lifecycle.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:91 | - approval | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Lifecycle.md](../05_Knowledge/Knowledge_Lifecycle.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:92 | - publication | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Lifecycle.md](../05_Knowledge/Knowledge_Lifecycle.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:93 | - revision | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Lifecycle.md](../05_Knowledge/Knowledge_Lifecycle.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:94 | - archival | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Lifecycle.md](../05_Knowledge/Knowledge_Lifecycle.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:95 | - retirement | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Lifecycle.md](../05_Knowledge/Knowledge_Lifecycle.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:97 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:99 | ### 05.04 Document Standards | Draft destination; coverage not certified | [05_Knowledge/Document_Standards.md](../05_Knowledge/Document_Standards.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:101 | Defines | Draft destination; coverage not certified | [05_Knowledge/Document_Standards.md](../05_Knowledge/Document_Standards.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:103 | - templates | Draft destination; coverage not certified | [05_Knowledge/Document_Standards.md](../05_Knowledge/Document_Standards.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:104 | - naming conventions | Draft destination; coverage not certified | [05_Knowledge/Document_Standards.md](../05_Knowledge/Document_Standards.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:105 | - formatting | Draft destination; coverage not certified | [05_Knowledge/Document_Standards.md](../05_Knowledge/Document_Standards.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:106 | - version numbering | Draft destination; coverage not certified | [05_Knowledge/Document_Standards.md](../05_Knowledge/Document_Standards.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:107 | - identifiers | Draft destination; coverage not certified | [05_Knowledge/Document_Standards.md](../05_Knowledge/Document_Standards.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:109 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:111 | ### 05.05 Classification | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:113 | Knowledge levels such as | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:115 | - Public | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:116 | - Internal | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:117 | - Confidential | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:118 | - Restricted | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:120 | and handling requirements for each. | Draft destination; coverage not certified | [05_Knowledge/Classification.md](../05_Knowledge/Classification.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:122 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:124 | ### 05.06 Ownership | Draft destination; coverage not certified | [05_Knowledge/Ownership.md](../05_Knowledge/Ownership.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:126 | Every document must identify: | Draft destination; coverage not certified | [05_Knowledge/Ownership.md](../05_Knowledge/Ownership.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:128 | - Owner | Draft destination; coverage not certified | [05_Knowledge/Ownership.md](../05_Knowledge/Ownership.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:129 | - Approver | Draft destination; coverage not certified | [05_Knowledge/Ownership.md](../05_Knowledge/Ownership.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:130 | - Custodian | Draft destination; coverage not certified | [05_Knowledge/Ownership.md](../05_Knowledge/Ownership.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:131 | - Review cycle | Draft destination; coverage not certified | [05_Knowledge/Ownership.md](../05_Knowledge/Ownership.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:133 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:135 | ### 05.07 Version Control | Draft destination; coverage not certified | [05_Knowledge/Version_Control.md](../05_Knowledge/Version_Control.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:137 | Defines: | Draft destination; coverage not certified | [05_Knowledge/Version_Control.md](../05_Knowledge/Version_Control.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:139 | - revision history | Draft destination; coverage not certified | [05_Knowledge/Version_Control.md](../05_Knowledge/Version_Control.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:140 | - semantic versioning | Draft destination; coverage not certified | [05_Knowledge/Version_Control.md](../05_Knowledge/Version_Control.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:141 | - change logs | Draft destination; coverage not certified | [05_Knowledge/Version_Control.md](../05_Knowledge/Version_Control.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:142 | - superseded documents | Draft destination; coverage not certified | [05_Knowledge/Version_Control.md](../05_Knowledge/Version_Control.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:143 | - rollback procedures | Draft destination; coverage not certified | [05_Knowledge/Version_Control.md](../05_Knowledge/Version_Control.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:145 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:147 | ### 05.08 Traceability | Draft destination; coverage not certified | [05_Knowledge/Traceability.md](../05_Knowledge/Traceability.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:149 | Every governing document should trace to: | Draft destination; coverage not certified | [05_Knowledge/Traceability.md](../05_Knowledge/Traceability.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:151 | - governing policy | Draft destination; coverage not certified | [05_Knowledge/Traceability.md](../05_Knowledge/Traceability.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:152 | - applicable authority | Draft destination; coverage not certified | [05_Knowledge/Traceability.md](../05_Knowledge/Traceability.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:153 | - affected roles | Draft destination; coverage not certified | [05_Knowledge/Traceability.md](../05_Knowledge/Traceability.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:154 | - operational procedures | Draft destination; coverage not certified | [05_Knowledge/Traceability.md](../05_Knowledge/Traceability.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:155 | - verification requirements | Draft destination; coverage not certified | [05_Knowledge/Traceability.md](../05_Knowledge/Traceability.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:157 | This creates complete governance traceability. | Draft destination; coverage not certified | [05_Knowledge/Traceability.md](../05_Knowledge/Traceability.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:159 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:161 | ### 05.09 Knowledge Quality | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Quality.md](../05_Knowledge/Knowledge_Quality.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:163 | Defines quality requirements such as: | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Quality.md](../05_Knowledge/Knowledge_Quality.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:165 | - Accuracy | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Quality.md](../05_Knowledge/Knowledge_Quality.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:166 | - Completeness | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Quality.md](../05_Knowledge/Knowledge_Quality.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:167 | - Consistency | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Quality.md](../05_Knowledge/Knowledge_Quality.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:168 | - Currency | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Quality.md](../05_Knowledge/Knowledge_Quality.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:169 | - Verifiability | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Quality.md](../05_Knowledge/Knowledge_Quality.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:170 | - Readability | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Quality.md](../05_Knowledge/Knowledge_Quality.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:172 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:174 | ### 05.10 AI Knowledge Governance | Draft destination; coverage not certified | [05_Knowledge/AI_Knowledge_Governance.md](../05_Knowledge/AI_Knowledge_Governance.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:176 | Defines rules for AI-generated content. | Draft destination; coverage not certified | [05_Knowledge/AI_Knowledge_Governance.md](../05_Knowledge/AI_Knowledge_Governance.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:178 | Examples: | Draft destination; coverage not certified | [05_Knowledge/AI_Knowledge_Governance.md](../05_Knowledge/AI_Knowledge_Governance.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:180 | - attribution | Draft destination; coverage not certified | [05_Knowledge/AI_Knowledge_Governance.md](../05_Knowledge/AI_Knowledge_Governance.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:181 | - verification requirements | Draft destination; coverage not certified | [05_Knowledge/AI_Knowledge_Governance.md](../05_Knowledge/AI_Knowledge_Governance.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:182 | - approval workflow | Draft destination; coverage not certified | [05_Knowledge/AI_Knowledge_Governance.md](../05_Knowledge/AI_Knowledge_Governance.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:183 | - confidence levels | Draft destination; coverage not certified | [05_Knowledge/AI_Knowledge_Governance.md](../05_Knowledge/AI_Knowledge_Governance.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:184 | - prohibited autonomous changes | Draft destination; coverage not certified | [05_Knowledge/AI_Knowledge_Governance.md](../05_Knowledge/AI_Knowledge_Governance.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:185 | - human review requirements | Draft destination; coverage not certified | [05_Knowledge/AI_Knowledge_Governance.md](../05_Knowledge/AI_Knowledge_Governance.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:187 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:189 | ## Inputs | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:191 | Receives knowledge from: | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:193 | - Governance | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:194 | - Authority | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:195 | - Roles | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:196 | - Policies | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:197 | - Operations | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:198 | - External Regulations | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:199 | - Subject Matter Experts | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:201 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:203 | ## Outputs | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:205 | Provides trusted knowledge to: | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:207 | - Operations | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:208 | - Automation | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:209 | - AI systems | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:210 | - Employees | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:211 | - Customers (when applicable) | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:212 | - Auditors | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:213 | - Compliance activities | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:215 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:217 | ## Key Principles | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:219 | - Every fact has one authoritative source. | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:220 | - Every document has an owner. | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:221 | - Every document has a lifecycle. | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:222 | - Knowledge must be versioned. | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:223 | - Knowledge must be traceable. | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:224 | - Knowledge should be searchable. | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:225 | - AI may assist but does not become the authority. | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:226 | - Historical knowledge is preserved, not overwritten. | Draft destination; coverage not certified | [05_Knowledge/Knowledge_Architecture.md](../05_Knowledge/Knowledge_Architecture.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:228 | --- | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:230 | ## Relationships Within BGF | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:232 | &#96;&#96;&#96;text | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:233 | 00_Governance | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:234 |       │ | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:235 |       ▼ | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:236 | 01_Roles | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:237 | 02_Authority | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:238 | 03_Policies | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:239 | 04_Operations | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:240 |       │ | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:241 |       ▼ | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:242 | 05_Knowledge | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:243 |       │ | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:244 |       ▼ | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:245 | 06_Automation | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:246 |       │ | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:247 |       ▼ | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:248 | 07_Reference | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:249 | &#96;&#96;&#96; | Context / formatting |  |
+| 4e31c4ac-7c4d-4c86-822d-d083e2db32df:1:251 | In this model, **05_Knowledge** acts as the organization's governed knowledge repository. It ensures that every policy, procedure, decision, and operational artifact has a defined owner, lifecycle, authoritative source, and traceable relationship to the rest of the Business Governance Framework. | Draft destination; coverage not certified | [ARCHITECTURE_RECONCILIATION.md](../ARCHITECTURE_RECONCILIATION.md) |
