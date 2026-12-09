@@ -23,3 +23,7 @@ All 12 raw archives inspected for artifact candidates; exhaustive semantic recon
 ## Reference validation update
 
 All 14 subsystem and nested operational README files checked for relative Markdown link targets at baseline `7a81f82d4de1b078bbda34f1aa6f1b96d6c18369`; no missing targets found. Roles hierarchy corrected and proposed AI modules clarified. Individual companion validation remains outstanding.
+
+## Companion structural validation — 2026-12-09
+
+All 99 companion documents checked in bounded batches for relative link targets, draft status and literal TBD entries. No broken relative links; all 99 retain draft status. 504 literal TBD entries counted across batches (57 + 99 + 191 + 157). These are placeholders, not independent requirements or completed specifications. Four nested operational READMEs and ten subsystem READMEs were checked separately. Historical semantic completeness and source-to-requirement fidelity remain unverified; no approval or implementation implied.
