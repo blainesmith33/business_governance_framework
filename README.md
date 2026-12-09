@@ -8,7 +8,7 @@ BGF establishes the rules by which people, AI systems, policies, operational pro
 
 ## Project Status
 
-BGF is in documented conceptual architecture and foundational specification development, progressing toward (not certified at) maturity Level 1. All ten subsystem directories exist. The repository contains 142 tracked files, including 24 historical chat exports, recovered subsystem designs and draft companion documents. No operational software, approved governance package, runtime tests, technical integrations or business pilot are demonstrated. See [artifact recovery register](ARTIFACT_RECOVERY_REGISTER.md) and [architecture reconciliation](ARCHITECTURE_RECONCILIATION.md).
+BGF is in documented conceptual architecture and foundational specification development, progressing toward (not certified at) maturity Level 1. At the reviewed baseline `9ad338cb74a6170465e2a5531c906c561e053ac2`, the repository contains 157 tracked files: 115 subsystem documents, 24 original conversation exports, 13 historical traceability documents and five root project documents. All ten subsystem directories exist. Historical artifact existence reconciliation is complete within the supplied 12 conversation pairs; no further identifiable missing BGF artifacts were found. Recovered specifications remain drafts. No operational software, approved governance package, runtime tests, technical integrations or business pilot are demonstrated. See [artifact recovery register](ARTIFACT_RECOVERY_REGISTER.md), [architecture reconciliation](ARCHITECTURE_RECONCILIATION.md) and [current project status](PROJECT_STATUS.md).
 
 ## Why BGF Exists
 
@@ -253,7 +253,7 @@ As BGF matures, the repository is expected to include:
 
 ## Development Roadmap
 
-Repository scaffolding is established. The immediate development direction is to:
+Historical artifact recovery is complete within the reviewed scope. The next phase is framework development, not further historical reconciliation. The proposed development direction is to:
 
 1. Formalize the framework's foundational governance, scope, principles, and boundaries.
 2. Define the recognized human, organizational, and AI role model.
